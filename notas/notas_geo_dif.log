@@ -1,0 +1,2266 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.6.24)  19 OCT 2026 09:47
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**c:/Users/10921/Documents/GitHub/diff-geo/notas/notas_geo_dif.tex
+(c:/Users/10921/Documents/GitHub/diff-geo/notas/notas_geo_dif.tex
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-05-26>
+(C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo
+File: size11.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count276
+\c@section=\count277
+\c@subsection=\count278
+\c@subsubsection=\count279
+\c@paragraph=\count280
+\c@subparagraph=\count281
+\c@figure=\count282
+\c@table=\count283
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen150
+) (preamble.tex (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2026/05/19 v2.18d AMS math features
+\@mathmargin=\skip51
+
+For additional information on amsmath, use the `?' option.
+(C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+Package: amstext 2024/11/17 v2.01 AMS text
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks17
+\ex@=\dimen151
+)) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen152
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count284
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count285
+\leftroot@=\count286
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count287
+\DOTSCASE@=\count288
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box53
+\strutbox@=\box54
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen153
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count289
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count290
+\dotsspace@=\muskip17
+\c@parentequation=\count291
+\dspbrk@lvl=\count292
+\tag@help=\toks18
+\row@=\count293
+\column@=\count294
+\maxfields@=\count295
+\andhelp@=\toks19
+\eqnshift@=\dimen154
+\alignsep@=\dimen155
+\tagshift@=\dimen156
+\tagwidth@=\dimen157
+\totwidth@=\dimen158
+\lineht@=\dimen159
+\@envbody=\toks20
+\multlinegap=\skip52
+\multlinetaggap=\skip53
+\mathdisplay@stack=\toks21
+LaTeX Info: Redefining \[ on input line 2965.
+LaTeX Info: Redefining \] on input line 2966.
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+)) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/amscls\amsthm.sty
+Package: amsthm 2020/05/29 v2.20.6
+\thm@style=\toks22
+\thm@bodyfont=\toks23
+\thm@headfont=\toks24
+\thm@notefont=\toks25
+\thm@headpunct=\toks26
+\thm@preskip=\skip54
+\thm@postskip=\skip55
+\thm@headsep=\skip56
+\dth@everypar=\toks27
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/tensor\tensor.sty
+Package: tensor 2023/07/18 v2.2 tensor indices package (PGR)
+\tnsr@Sps=\toks28
+\tnsr@Sbs=\toks29
+\tnsr@Spe=\toks30
+\tnsr@Sbe=\toks31
+\ncld@Mno=\toks32
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/graphics\dvipsnam.def
+File: dvipsnam.def 2026-05-17 v3.0m Driver-dependent file (DPC,SPQR)
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.sty
+Package: microtype 2026/03/01 v3.2d Micro-typographical refinements (RS)
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+Package: keyval 2026-05-17 v1.15 key=value parser (DPC)
+\KV@toks@=\toks33
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count296
+)
+\MT@toks=\toks34
+\MT@tempbox=\box55
+\MT@count=\count297
+LaTeX Info: Redefining \noprotrusionifhmode on input line 1084.
+LaTeX Info: Redefining \leftprotrusion on input line 1085.
+\MT@prot@toks=\toks35
+LaTeX Info: Redefining \rightprotrusion on input line 1104.
+LaTeX Info: Redefining \textls on input line 1449.
+\MT@outer@kern=\dimen160
+LaTeX Info: Redefining \microtypecontext on input line 2053.
+LaTeX Info: Redefining \textmicrotypecontext on input line 2070.
+\MT@listname@count=\count298
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype-pdftex.def
+File: microtype-pdftex.def 2026/03/01 v3.2d Definitions specific to pdftex (RS)
+LaTeX Info: Redefining \lsstyle on input line 944.
+LaTeX Info: Redefining \lslig on input line 944.
+\MT@outer@space=\skip57
+)
+Package microtype Info: Loading configuration file microtype.cfg.
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.cfg
+File: microtype.cfg 2026/03/01 v3.2d microtype main configuration file (RS)
+)
+LaTeX Info: Redefining \microtypesetup on input line 3065.
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
+Package: babel 2026/05/20 v26.8 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
+\babel@savecnt=\count299
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2084.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2086.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input line 2088.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input line 2089.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) on input line 2090.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) on input line 2092.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2117.
+\U@D=\dimen161
+\l@unhyphenated=\language79
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count300
+Package babel Info: Configuration files are deprecated, as
+(babel)             they can break document portability.
+(babel)             Reported on input line 4228.
+
+*************************************
+* Local config file bblopts.cfg used
+*
+(C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg
+File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of babel
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/es\babel-spanish.tex)
+Package babel Info: Importing font and identification data for spanish
+(babel)             from babel-es.ini. Reported on input line 4356.
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/babel-spanish\spanish.ldf
+Language: spanish.ldf 2021/05/27 v5.0q Spanish support from the babel system
+\es@quottoks=\toks36
+\es@quotdepth=\count301
+Package babel Info: Making " an active character on input line 570.
+Package babel Info: Making < an active character on input line 722.
+Package babel Info: Making > an active character on input line 722.
+))
+LaTeX Encoding Info:    Redeclaring text command \guillemotleft (encoding OT1) on input line 13.
+LaTeX Encoding Info:    Redeclaring text command \guillemotright (encoding OT1) on input line 13.
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+Package: geometry 2026/03/07 v6.0 Page Geometry
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+))
+\Gm@cnth=\count302
+\Gm@cntv=\count303
+\c@Gm@tempcnt=\count304
+\Gm@bindingoffset=\dimen162
+\Gm@wd@mp=\dimen163
+\Gm@odd@mp=\dimen164
+\Gm@even@mp=\dimen165
+\Gm@layoutwidth=\dimen166
+\Gm@layoutheight=\dimen167
+\Gm@layouthoffset=\dimen168
+\Gm@layoutvoffset=\dimen169
+\Gm@dimlist=\toks37
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg)) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/parskip\parskip.sty
+Package: parskip 2021-03-14 v2.0h non-zero parskip adjustments
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+))) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/marginfit\marginfit.sty
+Package: marginfit 2018/06/08 v1.1 Fit Margin Paragraphs
+\marginfit@insert=\insert252
+\marginfit@reverse=\box56
+\c@marginfit@w=\count305
+\c@marginfit@r=\count306
+\c@marginfit@t=\count307
+\marginfit@top=\dimen170
+\marginfit@min=\dimen171
+\marginfit@pos=\dimen172
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/marginnote\marginnote.sty
+Package: marginnote 2026-06-15 1.5 non floating margin notes for LaTeX 
+\c@mn@abspage=\count308
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/tools\calc.sty
+Package: calc 2025/03/01 v4.3b Infix arithmetic (KKT,FJ)
+\calc@Acount=\count309
+\calc@Bcount=\count310
+\calc@Adimen=\dimen173
+\calc@Bdimen=\dimen174
+\calc@Askip=\skip58
+\calc@Bskip=\skip59
+LaTeX Info: Redefining \setlength on input line 86.
+LaTeX Info: Redefining \addtolength on input line 87.
+\calc@Ccount=\count311
+\calc@Cskip=\skip60
+)
+\marginnotelift=\skip61
+\c@marginexercise=\count312
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+Package: graphicx 2026-05-17 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+)
+\Gin@req@height=\dimen175
+\Gin@req@width=\dimen176
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen177
+\captionmargin=\dimen178
+\caption@leftmargin=\dimen179
+\caption@rightmargin=\dimen180
+\caption@width=\dimen181
+\caption@indent=\dimen182
+\caption@parindent=\dimen183
+\caption@hangindent=\dimen184
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count313
+\c@continuedfloat=\count314
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/floatrow\floatrow.sty
+Package: floatrow 2008/08/02 v0.3b floatrow: float package extension
+\c@float@type=\count315
+\float@exts=\toks38
+\float@box=\box57
+\@floatcapt=\box58
+Package floatrow Info: Modified float package code loaded on input line 455.
+Package floatrow Info: Modified rotfloat package code loaded on input line 473.
+\FR@everyfloat=\toks39
+\flrow@foot=\insert251
+\FB@wd=\dimen185
+\FBo@wd=\dimen186
+\FBc@wd=\dimen187
+\FBo@ht=\skip62
+\FBc@ht=\skip63
+\FBf@ht=\skip64
+\FBo@max=\skip65
+\FBc@max=\skip66
+\FBf@max=\skip67
+\c@FBl@b=\count316
+\floatbox@depth=\count317
+\c@FRobj=\count318
+\c@FRsobj=\count319
+\Xhsize=\skip68
+\sXhsize=\skip69
+\Zhsize=\skip70
+\sZhsize=\skip71
+\flrow@rowbox=\box59
+\FR@Zunitlength=\dimen188
+\c@FBcnt=\count320
+\FPOScnt=\count321
+\LTleft=\skip72
+\LTright=\skip73
+\LTleft=\skip74
+\LTright=\skip75
+\flrow@types=\toks40
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty
+Package: enumitem 2025/02/06 v3.11 Customized lists
+\labelindent=\skip76
+\enit@outerparindent=\dimen189
+\enit@toks=\toks41
+\enit@inbox=\box60
+\enit@count@id=\count322
+\enitdp@description=\count323
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/environ\environ.sty
+Package: environ 2014/05/04 v0.3 A new way to define environments
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/trimspaces\trimspaces.sty
+Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
+)) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/adjustbox\adjustbox.sty
+Package: adjustbox 2025/02/26 v1.3c Adjusting TeX boxes (trim, clip, ...)
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/xkeyval\xkeyval.sty
+Package: xkeyval 2022/06/16 v2.9 package option processing (HA)
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkeyval.tex (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkvutils.tex
+\XKV@toks=\toks42
+\XKV@tempa@toks=\toks43
+)
+\XKV@depth=\count324
+File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
+)) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/adjustbox\adjcalc.sty
+Package: adjcalc 2012/05/16 v1.1 Provides advanced setlength with multiple back-ends (calc, etex, pgfmath)
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/adjustbox\trimclip.sty
+Package: trimclip 2025/02/21 v1.2a Trim and clip general TeX material
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/collectbox\collectbox.sty
+Package: collectbox 2022/10/17 v0.4c Collect macro arguments as boxes
+\collectedbox=\box61
+)
+\tc@llx=\dimen190
+\tc@lly=\dimen191
+\tc@urx=\dimen192
+\tc@ury=\dimen193
+Package trimclip Info: Using driver 'tc-pdftex.def'.
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/adjustbox\tc-pdftex.def
+File: tc-pdftex.def 2025/02/26 v2.3 Clipping driver for pdftex
+))
+\adjbox@Width=\dimen194
+\adjbox@Height=\dimen195
+\adjbox@Depth=\dimen196
+\adjbox@Totalheight=\dimen197
+\adjbox@pwidth=\dimen198
+\adjbox@pheight=\dimen199
+\adjbox@pdepth=\dimen256
+\adjbox@ptotalheight=\dimen257
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/ifoddpage\ifoddpage.sty
+Package: ifoddpage 2022/10/18 v1.2 Conditionals for odd/even page detection
+\c@checkoddpage=\count325
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/varwidth\varwidth.sty
+Package: varwidth 2009/03/30 ver 0.92;  Variable-width minipages
+\@vwid@box=\box62
+\sift@deathcycles=\count326
+\@vwid@loff=\dimen258
+\@vwid@roff=\dimen259
+)
+==> First Aid for varwidth.sty applied!
+)
+\captionwidth=\skip77
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/mdwtools\footnote.sty
+Package: footnote 1997/01/28 1.13 Save footnotes around boxes
+\fn@notes=\box63
+\fn@width=\dimen260
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcolorbox.sty
+Package: tcolorbox 2026/05/28 version 6.10.0 text color boxes
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz.sty (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.sty (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-common.tex
+\pgfutil@everybye=\toks44
+\pgfutil@tempdima=\dimen261
+\pgfutil@tempdimb=\dimen262
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-latex.def
+\pgfutil@abb=\box64
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.code.tex (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex)
+Package: pgfrcs 2025-08-29 v3.1.11a (3.1.11a)
+))
+Package: pgf 2025-08-29 v3.1.11a (3.1.11a)
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.sty (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys.sty (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys.code.tex
+Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys.code.tex
+\pgfkeys@pathtoks=\toks45
+\pgfkeys@temptoks=\toks46
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeyslibraryfiltered.code.tex
+\pgfkeys@tmptoks=\toks47
+))
+\pgf@x=\dimen263
+\pgf@y=\dimen264
+\pgf@xa=\dimen265
+\pgf@ya=\dimen266
+\pgf@xb=\dimen267
+\pgf@yb=\dimen268
+\pgf@xc=\dimen269
+\pgf@yc=\dimen270
+\pgf@xd=\dimen271
+\pgf@yd=\dimen272
+\w@pgf@writea=\write3
+\r@pgf@reada=\read3
+\c@pgf@counta=\count327
+\c@pgf@countb=\count328
+\c@pgf@countc=\count329
+\c@pgf@countd=\count330
+\t@pgf@toka=\toks48
+\t@pgf@tokb=\toks49
+\t@pgf@tokc=\toks50
+\pgf@sys@id@count=\count331
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.cfg
+File: pgf.cfg 2025-08-29 v3.1.11a (3.1.11a)
+)
+Driver file for pgf: pgfsys-pdftex.def
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys-pdftex.def
+File: pgfsys-pdftex.def 2025-08-29 v3.1.11a (3.1.11a)
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys-common-pdf.def
+File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
+))) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsyssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfsyssoftpath@smallbuffer@items=\count332
+\pgfsyssoftpath@bigbuffer@items=\count333
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsysprotocol.code.tex
+File: pgfsysprotocol.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore.code.tex
+Package: pgfcore 2025-08-29 v3.1.11a (3.1.11a)
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code.tex (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil.code.tex) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathparser.code.tex
+\pgfmath@dimen=\dimen273
+\pgfmath@count=\count334
+\pgfmath@box=\box65
+\pgfmath@toks=\toks51
+\pgfmath@stack@operand=\toks52
+\pgfmath@stack@operation=\toks53
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.code.tex) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.basic.code.tex) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.trigonometric.code.tex) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.random.code.tex) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.comparison.code.tex) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.base.code.tex) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.round.code.tex) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.misc.code.tex) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.integerarithmetics.code.tex) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc.code.tex) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloat.code.tex
+\c@pgfmathroundto@lastzeros=\count335
+)) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code.tex) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepoints.code.tex
+File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@picminx=\dimen274
+\pgf@picmaxx=\dimen275
+\pgf@picminy=\dimen276
+\pgf@picmaxy=\dimen277
+\pgf@pathminx=\dimen278
+\pgf@pathmaxx=\dimen279
+\pgf@pathminy=\dimen280
+\pgf@pathmaxy=\dimen281
+\pgf@xx=\dimen282
+\pgf@xy=\dimen283
+\pgf@yx=\dimen284
+\pgf@yy=\dimen285
+\pgf@zx=\dimen286
+\pgf@zy=\dimen287
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@path@lastx=\dimen288
+\pgf@path@lasty=\dimen289
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathusage.code.tex
+File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@shorten@end@additional=\dimen290
+\pgf@shorten@start@additional=\dimen291
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorescopes.code.tex
+File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfpic=\box66
+\pgf@hbox=\box67
+\pgf@layerbox@main=\box68
+\pgf@picture@serial@count=\count336
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoregraphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgflinewidth=\dimen292
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoretransformations.code.tex
+File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@pt@x=\dimen293
+\pgf@pt@y=\dimen294
+\pgf@pt@temp=\dimen295
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorequick.code.tex
+File: pgfcorequick.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreobjects.code.tex
+File: pgfcoreobjects.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorearrows.code.tex
+File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfarrowsep=\dimen296
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreshade.code.tex
+File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@max=\dimen297
+\pgf@sys@shading@range@num=\count337
+\pgf@shadingcount=\count338
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreimage.code.tex
+File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreexternal.code.tex
+File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfexternal@startupbox=\box69
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorelayers.code.tex
+File: pgfcorelayers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoretransparency.code.tex
+File: pgfcoretransparency.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepatterns.code.tex
+File: pgfcorepatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorerdf.code.tex
+File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+))) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmoduleshapes.code.tex
+File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfnodeparttextbox=\box70
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmoduleplot.code.tex
+File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfcomp-version-0-65.sty
+Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@nodesepstart=\dimen298
+\pgf@nodesepend=\dimen299
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfcomp-version-1-18.sty
+Package: pgfcomp-version-1-18 2025-08-29 v3.1.11a (3.1.11a)
+)) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.sty (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfkeys.sty (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys.code.tex)) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.sty (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code.tex)) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor.code.tex
+Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
+\pgffor@iter=\dimen300
+\pgffor@skip=\dimen301
+\pgffor@stack=\toks54
+\pgffor@toks=\toks55
+)) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz\tikz.code.tex
+Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibraryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@plot@mark@count=\count339
+\pgfplotmarksize=\dimen302
+)
+\tikz@lastx=\dimen303
+\tikz@lasty=\dimen304
+\tikz@lastxsaved=\dimen305
+\tikz@lastysaved=\dimen306
+\tikz@lastmovetox=\dimen307
+\tikz@lastmovetoy=\dimen308
+\tikzleveldistance=\dimen309
+\tikzsiblingdistance=\dimen310
+\tikz@figbox=\box71
+\tikz@figbox@bg=\box72
+\tikz@tempbox=\box73
+\tikz@tempbox@bg=\box74
+\tikztreelevel=\count340
+\tikznumberofchildren=\count341
+\tikznumberofcurrentchild=\count342
+\tikz@fig@count=\count343
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodulematrix.code.tex
+File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfmatrixcurrentrow=\count344
+\pgfmatrixcurrentcolumn=\count345
+\pgf@matrix@numberofcolumns=\count346
+)
+\tikz@expandcount=\count347
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+))) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/tools\verbatim.sty
+Package: verbatim 2024-01-22 v1.5x LaTeX2e package for verbatim enhancements
+\every@verbatim=\toks56
+\verbatim@line=\toks57
+\verbatim@in@stream=\read4
+)
+\tcb@titlebox=\box75
+\tcb@upperbox=\box76
+\tcb@lowerbox=\box77
+\tcb@phantombox=\box78
+\c@tcbbreakpart=\count348
+\c@tcblayer=\count349
+\c@tcolorbox@number=\count350
+\l__tcobox_tmpa_box=\box79
+\l__tcobox_tmpa_dim=\dimen311
+\tcb@temp=\box80
+\tcb@temp=\box81
+\tcb@temp=\box82
+\tcb@temp=\box83
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbbreakable.code.tex
+Library (tcolorbox): 'tcbbreakable.code.tex' version '6.10.0'
+(C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/pdfcol\pdfcol.sty
+Package: pdfcol 2022-09-21 v1.7 Handle new color stacks for pdfTeX (HO)
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+))
+Package pdfcol Info: New color stack `tcb@breakable' = 1 on input line 23.
+\tcb@testbox=\box84
+\tcb@totalupperbox=\box85
+\tcb@totallowerbox=\box86
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbskins.code.tex
+Library (tcolorbox): 'tcbskins.code.tex' version '6.10.0'
+(C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/tikzfill\tikzfill.image.sty
+Package: tikzfill.image 2026/04/23 v1.2.0 Image filling library for TikZ
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/tikzfill\tikzlibraryfill.image.code.tex
+File: tikzlibraryfill.image.code.tex 2026/04/23 v1.2.0 Image filling library
+\l__tikzfill_tmpa_dim=\dimen312
+\l__tikzfill_tmpb_dim=\dimen313
+\l__tikzfill_img_box=\box87
+)) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbskinsjigsaw.code.tex
+Library (tcolorbox): 'tcbskinsjigsaw.code.tex' version '6.10.0'
+)))
+\c@observation=\count351
+\c@example=\count352
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2026-04-24 v7.01q Hypertext links for LaTeX
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+)) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+Package: nameref 2026-01-29 v2.58 Cross-referencing by name of section
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+)
+\c@section@level=\count353
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
+)
+\@linkdim=\dimen314
+\Hy@linkcounter=\count354
+\Hy@pagecounter=\count355
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2026-04-24 v7.01q Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count356
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
+File: puenc.def 2026-04-24 v7.01q Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Option `colorlinks' set `true' on input line 4070.
+Package hyperref Info: Hyper figures OFF on input line 4199.
+Package hyperref Info: Link nesting OFF on input line 4204.
+Package hyperref Info: Hyper index ON on input line 4207.
+Package hyperref Info: Plain pages OFF on input line 4214.
+Package hyperref Info: Backreferencing OFF on input line 4219.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4466.
+\c@Hy@tempcnt=\count357
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4805.
+\XeTeXLinkMargin=\dimen315
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
+))
+\Fld@menulength=\count358
+\Field@Width=\dimen316
+\Fld@charsize=\dimen317
+Package hyperref Info: Hyper figures OFF on input line 6091.
+Package hyperref Info: Link nesting OFF on input line 6096.
+Package hyperref Info: Hyper index ON on input line 6099.
+Package hyperref Info: backreferencing OFF on input line 6106.
+Package hyperref Info: Link coloring ON on input line 6109.
+Package hyperref Info: Link coloring with OCG OFF on input line 6116.
+Package hyperref Info: PDF/A mode OFF on input line 6121.
+\Hy@abspage=\count359
+\c@Item=\count360
+\c@Hfootnote=\count361
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+File: hpdftex.def 2026-04-24 v7.01q Hyperref driver for pdfTeX
+\Fld@listcount=\count362
+\c@bookmark@seq@number=\count363
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfilecheck.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 284.
+)
+\Hy@SectionHShift=\skip78
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/bookmark\bookmark.sty
+Package: bookmark 2026-05-21 v1.32 PDF bookmarks (HO)
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdftex.def
+File: l3backend-pdftex.def 2026-02-18 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count364
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/bookmark\bkm-pdftex.def
+File: bkm-pdftex.def 2026-05-21 v1.32 bookmark driver for pdfTeX (HO)
+\BKM@id=\count365
+)) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/cleveref\cleveref.sty
+Package: cleveref 2018/03/27 v0.21.4 Intelligent cross-referencing
+Package cleveref Info: `hyperref' support loaded on input line 2370.
+LaTeX Info: Redefining \cref on input line 2370.
+LaTeX Info: Redefining \Cref on input line 2370.
+LaTeX Info: Redefining \crefrange on input line 2370.
+LaTeX Info: Redefining \Crefrange on input line 2370.
+LaTeX Info: Redefining \cpageref on input line 2370.
+LaTeX Info: Redefining \Cpageref on input line 2370.
+LaTeX Info: Redefining \cpagerefrange on input line 2370.
+LaTeX Info: Redefining \Cpagerefrange on input line 2370.
+LaTeX Info: Redefining \labelcref on input line 2370.
+LaTeX Info: Redefining \labelcpageref on input line 2370.
+Package cleveref Info: `amsthm' support loaded on input line 3026.
+Package cleveref Info: include cross-reference names in hyperlinks on input line 7836.
+Package cleveref Info: include cross-reference names in hyperlinks on input line 7852.
+)
+==> First Aid for cleveref.sty applied!
+(C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/media9\media9.sty
+Package: media9 2025/06/24 v1.30 acrobat-9/X compatible media
+\g_mix_pkgresizeflag_int=\count366
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/media9\pdfbase.sty
+Package: pdfbase 2024/09/16 v0.59 driver independent access to low-level PDF features
+\g_pbs_page_int=\count367
+\g_pbs_oc_int=\count368
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/ocgx2\ocgbase.sty
+Package: ocgbase 2024/09/15 v0.24 support package for ocgx2.sty
+)
+\l_mix_poster_box=\box88
+\g_mix_wd_dim=\dimen318
+\g_mix_ht_dim=\dimen319
+\g_mix_dp_dim=\dimen320
+\g_mix_rmcnt_int=\count369
+\l_mix_viewcnt_int=\count370
+\g@mix@page@int=\count371
+\g_mix_resizeflag_int=\count372
+\l_mix_lineno_int=\count373
+\l_mix_pbtn_box=\box89
+\g_mix_mbtncnt_int=\count374
+\mix@btn@dim=\dimen321
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/asymptote\asymptote.sty
+Package: asymptote 2024/02/26 v1.38 Asymptote style file for LaTeX
+ (notas_geo_dif.pre)
+\ASYbox=\box90
+\ASYdimen=\dimen322
+\c@asy=\count375
+\AsyStream=\write4
+\AsyPreStream=\write5
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifpdf.sty
+Package: ifpdf 2019/10/25 v3.4 ifpdf legacy package. Use iftex instead.
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifxetex.sty
+Package: ifxetex 2019/10/25 v0.7 ifxetex legacy package. Use iftex instead.
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/catchfile\catchfile.sty
+Package: catchfile 2019/12/09 v1.8 Catch the contents of a file (HO)
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/generic/etexcmds\etexcmds.sty
+Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
+))
+\openout5 = `notas_geo_dif.pre'.
+
+)) (asy_preamble.tex
+Package hyperref Info: Option `setpagesize' set `false' on input line 2.
+Package hyperref Info: Option `unicode' set `true' on input line 2.
+) (notas_geo_dif.aux)
+\openout1 = `notas_geo_dif.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count376
+\scratchdimen=\dimen323
+\scratchbox=\box91
+\nofMPsegments=\count377
+\nofMParguments=\count378
+\everyMPshowfont=\toks58
+\MPscratchCnt=\count379
+\MPscratchDim=\dimen324
+\MPnumerator=\count380
+\makeMPintoPDFobject=\count381
+\everyMPtoPDFconversion=\toks59
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/grfext\grfext.sty
+Package: grfext 2019/12/03 v1.3 Manage graphics extensions (HO)
+)
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+Package grfext Info: Graphics extension search list:
+(grfext)             [.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps]
+(grfext)             \AppendGraphicsExtensions on input line 504.
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+Package microtype Info: Patching varwidth to enable character protrusion.
+\MT@vwid@leftmargin=\dimen325
+\MT@vwid@rightmargin=\dimen326
+LaTeX Info: Redefining \microtypecontext on input line 7.
+Package microtype Info: Applying patch `item' on input line 7.
+Package microtype Info: Applying patch `toc' on input line 7.
+Package microtype Info: Applying patch `eqnum' on input line 7.
+Package microtype Info: Applying patch `footnote' on input line 7.
+Package microtype Info: Applying patch `verbatim' on input line 7.
+LaTeX Info: Redefining \microtypesetup on input line 7.
+Package microtype Info: Generating PDF output.
+Package microtype Info: Character protrusion enabled (level 2).
+Package microtype Info: Using default protrusion set `alltext'.
+Package microtype Info: Automatic font expansion enabled (level 2),
+(microtype)             stretch: 20, shrink: 20, step: 1, non-selected.
+Package microtype Info: Using default expansion set `alltext-nott'.
+Package microtype Info: Patching command `\showhyphens'.
+Package microtype Info: No adjustment of tracking.
+Package microtype Info: No adjustment of interword spacing.
+Package microtype Info: No adjustment of character kerning.
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
+File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman (RS)
+)
+LaTeX Info: Redefining \. on input line 7.
+LaTeX Info: Redefining \% on input line 7.
+Package babel Info: 'spanish' activates 'spanish' shorthands.
+(babel)             Reported on input line 7.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(108.12054pt, 381.26678pt, 108.12054pt)
+* v-part:(T,H,B)=(85.35826pt, 674.33032pt, 85.35826pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=381.26678pt
+* \textheight=674.33032pt
+* \oddsidemargin=35.85056pt
+* \evensidemargin=35.85056pt
+* \topmargin=-23.91173pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=11.0pt
+* \footskip=30.0pt
+* \marginparwidth=79.6678pt
+* \marginparsep=8.5359pt
+* \columnsep=10.0pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: float package is loaded.
+Package caption Info: floatrow package is loaded.
+Package caption Info: floatrow package is loaded.
+Package caption Info: hyperref package is loaded.
+Package caption Info: End \AtBeginDocument code.
+Package hyperref Info: Link coloring ON on input line 7.
+(portada.tex
+No file notas_geo_dif.toc.
+\tf@toc=\write6
+\openout6 = `notas_geo_dif.toc'.
+
+) [1
+
+{C:/Users/10921/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}] (0-resumen.tex
+
+LaTeX Warning: Reference `sec.1motivacion' on page 1 undefined on input line 10.
+
+
+LaTeX Warning: Reference `sec.2tensores' on page 1 undefined on input line 14.
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.15 
+      [1]
+Package marginnote Info: Using workaround for absolute page number on input line 15.
+
+
+LaTeX Warning: Reference `sec.2tensores' on page 1 undefined on input line 16.
+
+
+LaTeX Warning: Reference `sec.1motivacion' on page 1 undefined on input line 16.
+
+
+LaTeX Warning: Reference `sec.3variedades' on page 1 undefined on input line 16.
+
+
+LaTeX Warning: Reference `sec.4curvatura' on page 1 undefined on input line 16.
+
+) (1-motivacion.tex [2]
+
+LaTeX Warning: Reference `subsec.1newton' on page 1 undefined on input line 5.
+
+
+LaTeX Warning: Reference `subsec.1transformaciones' on page 1 undefined on input line 5.
+
+
+LaTeX Warning: Reference `subsec.1escalares' on page 1 undefined on input line 5.
+
+
+LaTeX Warning: Reference `subsec.1relatividad' on page 1 undefined on input line 5.
+
+LaTeX Font Info:    Trying to load font information for U+msa on input line 12.
+(C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg
+File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 12.
+ (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msb.cfg
+File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
+)
+
+LaTeX Warning: Reference `eq.1-newton' on page 1 undefined on input line 17.
+
+Package marginnote Info: right page because not two side mode on input line 17.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 17.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `cmss' (encoding: OT1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+LaTeX Font Info:    Font shape `OT1/cmss/m/it' in size <8> not available
+(Font)              Font shape `OT1/cmss/m/sl' tried instead on input line 17.
+
+LaTeX Warning: Reference `eq.1-newton' on page 1 undefined on input line 19.
+
+Package marginnote Info: right page because not two side mode on input line 21.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 21.
+[3]
+Package marginnote Info: right page because not two side mode on input line 23.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 23.
+ (figuras/espacio_base_R3.tex
+<./figuras/espacio_base_R3+0_0.pdf, id=54, 145.54375pt x 101.37875pt>
+File: ./figuras/espacio_base_R3+0_0.pdf Graphic file (type pdf)
+<use ./figuras/espacio_base_R3+0_0.pdf>
+Package pdftex.def Info: ./figuras/espacio_base_R3+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 101.3785pt.
+File: ./figuras/espacio_base_R3+0_0.pdf Graphic file (type pdf)
+<use ./figuras/espacio_base_R3+0_0.pdf>
+Package pdftex.def Info: ./figuras/espacio_base_R3+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 101.3785pt.
+<<./figuras/espacio_base_R3+0.prc>><<asylabels.js>><<3Dmenu.js>>)
+
+LaTeX Warning: Reference `fig.1-espacio_base_R3' on page 1 undefined on input line 33.
+
+Package marginnote Info: right page because not two side mode on input line 39.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 39.
+
+LaTeX Warning: Reference `eq.1-sumatorio' on page 1 undefined on input line 39.
+
+
+LaTeX Warning: Reference `eq.1-newton' on page 1 undefined on input line 44.
+
+
+LaTeX Warning: Reference `eq.1-newton' on page 1 undefined on input line 48.
+
+[4 <./figuras/espacio_base_R3+0_0.pdf>]
+Package marginnote Info: right page because not two side mode on input line 50.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 50.
+ (figuras/espacio_base_S2.tex
+<./figuras/espacio_base_S2+0_0.pdf, id=90, 145.54375pt x 138.5175pt>
+File: ./figuras/espacio_base_S2+0_0.pdf Graphic file (type pdf)
+<use ./figuras/espacio_base_S2+0_0.pdf>
+Package pdftex.def Info: ./figuras/espacio_base_S2+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 138.51715pt.
+File: ./figuras/espacio_base_S2+0_0.pdf Graphic file (type pdf)
+<use ./figuras/espacio_base_S2+0_0.pdf>
+Package pdftex.def Info: ./figuras/espacio_base_S2+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 138.51715pt.
+<<./figuras/espacio_base_S2+0.prc>>)
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 65.
+See the caption package documentation for explanation.
+
+LaTeX Font Info:    Font shape `OT1/cmss/m/it' in size <9> not available
+(Font)              Font shape `OT1/cmss/m/sl' tried instead on input line 67.
+[5]
+Package marginnote Info: right page because not two side mode on input line 79.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 79.
+
+
+LaTeX Warning: Reference `fig.1-espacio_base_S2' on page 1 undefined on input line 79.
+
+
+LaTeX Warning: Reference `fig.1-trayectorias_tangente_S2' on page 1 undefined on input line 81.
+
+(figuras/trayectorias_tangente_S2.tex
+<./figuras/trayectorias_tangente_S2+0_0.pdf, id=111, 145.54375pt x 138.5175pt>
+File: ./figuras/trayectorias_tangente_S2+0_0.pdf Graphic file (type pdf)
+<use ./figuras/trayectorias_tangente_S2+0_0.pdf>
+Package pdftex.def Info: ./figuras/trayectorias_tangente_S2+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 138.51715pt.
+File: ./figuras/trayectorias_tangente_S2+0_0.pdf Graphic file (type pdf)
+<use ./figuras/trayectorias_tangente_S2+0_0.pdf>
+Package pdftex.def Info: ./figuras/trayectorias_tangente_S2+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 138.51715pt.
+<<./figuras/trayectorias_tangente_S2+0.prc>>)
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 87.
+See the caption package documentation for explanation.
+
+
+LaTeX Warning: Reference `fig.1-trayectorias_tangente_S2' on page 1 undefined on input line 89.
+
+Package marginnote Info: right page because not two side mode on input line 92.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 92.
+
+LaTeX Warning: Reference `fig.1-trayectorias_tangente_S2' on page 1 undefined on input line 92.
+
+
+LaTeX Warning: Reference `fig.1-trayectorias_tangente_S2' on page 1 undefined on input line 94.
+
+Package marginnote Info: right page because not two side mode on input line 94.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 94.
+[6 <./figuras/espacio_base_S2+0_0.pdf>] [7 <./figuras/trayectorias_tangente_S2+0_0.pdf>]
+
+LaTeX Warning: Reference `fig.1-plano_coordenadas_rect' on page 1 undefined on input line 109.
+
+Package marginnote Info: right page because not two side mode on input line 126.
+
+LaTeX Warning: Reference `fig.1-plano_coordenadas_rect' on page 1 undefined on input line 126.
+
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 126.
+<figuras/plano_coordenadas_rect.pdf, id=150, 142.26349pt x 142.26349pt>
+File: figuras/plano_coordenadas_rect.pdf Graphic file (type pdf)
+<use figuras/plano_coordenadas_rect.pdf>
+Package pdftex.def Info: figuras/plano_coordenadas_rect.pdf  used on input line 131.
+(pdftex.def)             Requested size: 142.26312pt x 142.26312pt.
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 131.
+See the caption package documentation for explanation.
+
+LaTeX Font Info:    Trying to load font information for U+euf on input line 131.
+(C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\ueuf.fd
+File: ueuf.fd 2013/01/14 v3.01 Euler Fraktur
+) (C:\Users\10921\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-euf.cfg
+File: mt-euf.cfg 2006/07/03 v1.1 microtype config. file: AMS Euler Fraktur (RS)
+)
+
+LaTeX Warning: Reference `fig.1-trayectorias_tangente_S2' on page 1 undefined on input line 133.
+
+Package marginnote Info: right page because not two side mode on input line 135.
+
+LaTeX Warning: Reference `eq.1-transformacion_vectores_ejemplo1' on page 1 undefined on input line 135.
+
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 135.
+
+LaTeX Warning: Reference `fig.1-plano_coordenadas_rect' on page 1 undefined on input line 135.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_vectores_ejemplo1' on page 1 undefined on input line 140.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_coordenadas_ejemplo1' on page 1 undefined on input line 140.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_coordenadas_ejemplo1' on page 1 undefined on input line 140.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_vectores_ejemplo1' on page 1 undefined on input line 140.
+
+
+LaTeX Warning: Reference `sec.3variedades' on page 1 undefined on input line 145.
+
+
+LaTeX Warning: Reference `sec.2tensores' on page 1 undefined on input line 145.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_vectores_ejemplo1' on page 1 undefined on input line 147.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_coordenadas_ejemplo1' on page 1 undefined on input line 147.
+
+Package marginnote Info: right page because not two side mode on input line 147.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 147.
+
+LaTeX Warning: Reference `eq.1-transformacion_vectores' on page 1 undefined on input line 154.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_vectores_ejemplo1' on page 1 undefined on input line 154.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_coordenadas_ejemplo1' on page 1 undefined on input line 154.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_vectores_ejemplo1' on page 1 undefined on input line 154.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_vectores' on page 1 undefined on input line 154.
+
+[8 <./figuras/plano_coordenadas_rect.pdf>]
+
+LaTeX Warning: Reference `eq.1-transformacion_vectores' on page 1 undefined on input line 160.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_vectores' on page 1 undefined on input line 164.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_vectores' on page 1 undefined on input line 169.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_vectores' on page 1 undefined on input line 171.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_componentes' on page 1 undefined on input line 171.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_vectores' on page 1 undefined on input line 171.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_componentes' on page 1 undefined on input line 173.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_vectores' on page 1 undefined on input line 173.
+
+Package marginnote Info: right page because not two side mode on input line 184.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 184.
+
+LaTeX Warning: Reference `eq.1-transformacion_componentes' on page 1 undefined on input line 186.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_vectores' on page 1 undefined on input line 186.
+
+Package marginnote Info: right page because not two side mode on input line 186.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 186.
+Package marginnote Info: right page because not two side mode on input line 186.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 186.
+[9]
+
+LaTeX Warning: Reference `fig.1-plano_coordenadas_polar' on page 1 undefined on input line 203.
+
+
+LaTeX Warning: Reference `fig.1-plano_coordenadas_rect' on page 1 undefined on input line 203.
+
+
+LaTeX Warning: Reference `fig.1-plano_coordenadas_polar' on page 1 undefined on input line 205.
+
+<figuras/plano_coordenadas_polar.pdf, id=202, 142.26349pt x 142.26349pt>
+File: figuras/plano_coordenadas_polar.pdf Graphic file (type pdf)
+<use figuras/plano_coordenadas_polar.pdf>
+Package pdftex.def Info: figuras/plano_coordenadas_polar.pdf  used on input line 211.
+(pdftex.def)             Requested size: 142.26312pt x 142.26312pt.
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 211.
+See the caption package documentation for explanation.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_vectores' on page 1 undefined on input line 213.
+
+Package marginnote Info: right page because not two side mode on input line 213.
+
+LaTeX Warning: Reference `eq.1-transformacion_vectores' on page 1 undefined on input line 213.
+
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 213.
+
+LaTeX Warning: Reference `eq.1-transformacion_coordenadas_ejemplo2' on page 1 undefined on input line 227.
+
+Package marginnote Info: right page because not two side mode on input line 227.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 227.
+[10] [11 <./figuras/plano_coordenadas_polar.pdf>]
+
+LaTeX Warning: Reference `fig.1-plano_coordenadas_rect' on page 1 undefined on input line 233.
+
+Package marginnote Info: right page because not two side mode on input line 233.
+
+LaTeX Warning: Reference `ex.1-plano_coordenadas_rect' on page 1 undefined on input line 233.
+
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 233.
+
+LaTeX Warning: Reference `fig.1-hemisferio_norte_S2' on page 1 undefined on input line 243.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_coordenadas_ejemplo3' on page 1 undefined on input line 258.
+
+(figuras/hemisferio_norte_S2.tex
+<./figuras/hemisferio_norte_S2+0_0.pdf, id=239, 145.54375pt x 104.39pt>
+File: ./figuras/hemisferio_norte_S2+0_0.pdf Graphic file (type pdf)
+<use ./figuras/hemisferio_norte_S2+0_0.pdf>
+Package pdftex.def Info: ./figuras/hemisferio_norte_S2+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 104.38972pt.
+File: ./figuras/hemisferio_norte_S2+0_0.pdf Graphic file (type pdf)
+<use ./figuras/hemisferio_norte_S2+0_0.pdf>
+Package pdftex.def Info: ./figuras/hemisferio_norte_S2+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 104.38972pt.
+<<./figuras/hemisferio_norte_S2+0.prc>>)
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 264.
+See the caption package documentation for explanation.
+
+Package marginnote Info: right page because not two side mode on input line 266.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 266.
+
+LaTeX Warning: Reference `ex.1-plano_coordenadas_polar' on page 1 undefined on input line 266.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_vectores' on page 1 undefined on input line 266.
+
+Package marginnote Info: right page because not two side mode on input line 270.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 270.
+
+LaTeX Warning: Reference `ex.1-hemisferio_norte_S2' on page 1 undefined on input line 276.
+
+[12] [13 <./figuras/hemisferio_norte_S2+0_0.pdf>]
+
+LaTeX Warning: Reference `ex.1-plano_coordenadas_polar' on page 1 undefined on input line 282.
+
+Package marginnote Info: right page because not two side mode on input line 282.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 282.
+Package marginnote Info: right page because not two side mode on input line 282.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 282.
+
+LaTeX Warning: Reference `fig.1-atlas_S2' on page 1 undefined on input line 284.
+
+Package marginnote Info: right page because not two side mode on input line 284.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 284.
+(figuras/atlas_S2.tex
+<./figuras/atlas_S2+0_0.pdf, id=275, 145.54375pt x 145.54375pt>
+File: ./figuras/atlas_S2+0_0.pdf Graphic file (type pdf)
+<use ./figuras/atlas_S2+0_0.pdf>
+Package pdftex.def Info: ./figuras/atlas_S2+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 145.54338pt.
+File: ./figuras/atlas_S2+0_0.pdf Graphic file (type pdf)
+<use ./figuras/atlas_S2+0_0.pdf>
+Package pdftex.def Info: ./figuras/atlas_S2+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 145.54338pt.
+<<./figuras/atlas_S2+0.prc>>)
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 290.
+See the caption package documentation for explanation.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_componentes' on page 1 undefined on input line 297.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_vectores' on page 1 undefined on input line 297.
+
+
+LaTeX Warning: Reference `subsec.1transformaciones' on page 1 undefined on input line 297.
+
+[14 <./figuras/atlas_S2+0_0.pdf>]
+
+LaTeX Warning: Reference `eq.1-transformacion_componentes' on page 1 undefined on input line 299.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_vectores' on page 1 undefined on input line 299.
+
+Package marginnote Info: right page because not two side mode on input line 299.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 299.
+Package marginnote Info: right page because not two side mode on input line 304.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 304.
+
+LaTeX Warning: Reference `eq.1-primer_tensor' on page 1 undefined on input line 304.
+
+
+LaTeX Warning: Reference `sec.2tensores' on page 1 undefined on input line 304.
+
+
+LaTeX Warning: Reference `eq.1-vectores_invariantes' on page 1 undefined on input line 308.
+
+[15]
+Package marginnote Info: right page because not two side mode on input line 325.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 325.
+Package marginnote Info: right page because not two side mode on input line 325.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 325.
+
+
+LaTeX Warning: Reference `eq.1-longitud_camino' on page 1 undefined on input line 325.
+
+
+LaTeX Warning: Reference `ex.1-plano_coordenadas_rect' on page 1 undefined on input line 330.
+
+
+LaTeX Warning: Reference `fig.1-plano_coordenadas_rect_trayectoria' on page 1 undefined on input line 335.
+
+<figuras/plano_coordenadas_rect_trayectoria.pdf, id=313, 142.26349pt x 142.26349pt>
+File: figuras/plano_coordenadas_rect_trayectoria.pdf Graphic file (type pdf)
+<use figuras/plano_coordenadas_rect_trayectoria.pdf>
+Package pdftex.def Info: figuras/plano_coordenadas_rect_trayectoria.pdf  used on input line 353.
+(pdftex.def)             Requested size: 142.26312pt x 142.26312pt.
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 353.
+See the caption package documentation for explanation.
+
+
+LaTeX Warning: Reference `fig.1-plano_coordenadas_rect' on page 1 undefined on input line 353.
+
+
+LaTeX Warning: Reference `fig.1-plano_coordenadas_rect' on page 1 undefined on input line 353.
+
+Package marginnote Info: right page because not two side mode on input line 365.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 365.
+
+LaTeX Warning: Reference `eq.1-longitud_camino' on page 1 undefined on input line 369.
+
+Package marginnote Info: right page because not two side mode on input line 369.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 369.
+Package marginnote Info: right page because not two side mode on input line 371.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 371.
+[16] [17 <./figuras/plano_coordenadas_rect_trayectoria.pdf>]
+
+LaTeX Warning: Reference `eq.1-transformacion_vectores' on page 1 undefined on input line 382.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_componentes' on page 1 undefined on input line 382.
+
+
+LaTeX Warning: Reference `sec.3variedades' on page 1 undefined on input line 387.
+
+
+LaTeX Warning: Reference `sec.2tensores' on page 1 undefined on input line 387.
+
+
+LaTeX Warning: Reference `ex.1-plano_coordenadas_polar' on page 1 undefined on input line 393.
+
+
+LaTeX Warning: Reference `ex.1-plano_coordenadas_polar' on page 1 undefined on input line 399.
+
+
+LaTeX Warning: Reference `ex.1-plano_coordenadas_rect_trayectoria' on page 1 undefined on input line 399.
+
+
+LaTeX Warning: Reference `obs.1-bases_no_ortonormales' on page 1 undefined on input line 399.
+
+Package marginnote Info: right page because not two side mode on input line 401.
+
+LaTeX Warning: Reference `eq.1-transformacion_metrica' on page 1 undefined on input line 401.
+
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 401.
+[18]
+
+LaTeX Warning: Reference `eq.1-longitud_camino' on page 1 undefined on input line 406.
+
+Package marginnote Info: right page because not two side mode on input line 416.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 416.
+Package marginnote Info: right page because not two side mode on input line 416.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 416.
+Package marginnote Info: right page because not two side mode on input line 418.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 418.
+[19]
+
+LaTeX Warning: Reference `ex.1-metrica_polares_R2' on page 1 undefined on input line 432.
+
+Package marginnote Info: right page because not two side mode on input line 432.
+
+LaTeX Warning: Reference `ex.1-hemisferio_norte_S2' on page 1 undefined on input line 432.
+
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 432.
+Package marginnote Info: right page because not two side mode on input line 452.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 452.
+
+LaTeX Warning: Reference `fig.1-geodesicas_esfera' on page 1 undefined on input line 452.
+
+(figuras/geodesicas_esfera.tex
+<./figuras/geodesicas_esfera+0_0.pdf, id=381, 145.54375pt x 144.54pt>
+File: ./figuras/geodesicas_esfera+0_0.pdf Graphic file (type pdf)
+<use ./figuras/geodesicas_esfera+0_0.pdf>
+Package pdftex.def Info: ./figuras/geodesicas_esfera+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 144.53963pt.
+File: ./figuras/geodesicas_esfera+0_0.pdf Graphic file (type pdf)
+<use ./figuras/geodesicas_esfera+0_0.pdf>
+Package pdftex.def Info: ./figuras/geodesicas_esfera+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 144.53963pt.
+<<./figuras/geodesicas_esfera+0.prc>>)
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 458.
+See the caption package documentation for explanation.
+
+
+Underfull \hbox (badness 1142) in paragraph at lines 458--458
+[][]\OT1/cmss/m/n/10.95 (+20) Figura 9: |[]Ejemplos de tra-yec-to-rias
+ []
+
+[20]
+
+LaTeX Warning: Reference `fig.1-geodesicas_toro' on page 1 undefined on input line 467.
+
+(figuras/geodesicas_toro.tex
+<./figuras/geodesicas_toro+0_0.pdf, id=403, 145.54375pt x 63.23625pt>
+File: ./figuras/geodesicas_toro+0_0.pdf Graphic file (type pdf)
+<use ./figuras/geodesicas_toro+0_0.pdf>
+Package pdftex.def Info: ./figuras/geodesicas_toro+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 63.23608pt.
+File: ./figuras/geodesicas_toro+0_0.pdf Graphic file (type pdf)
+<use ./figuras/geodesicas_toro+0_0.pdf>
+Package pdftex.def Info: ./figuras/geodesicas_toro+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 63.23608pt.
+<<./figuras/geodesicas_toro+0.prc>>)
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 481.
+See the caption package documentation for explanation.
+
+Package marginnote Info: right page because not two side mode on input line 488.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 488.
+
+LaTeX Warning: Reference `eq.1-toro_lagrangiano' on page 1 undefined on input line 490.
+
+Package marginnote Info: right page because not two side mode on input line 490.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 490.
+
+LaTeX Warning: Reference `fig.1-geodesicas_toro' on page 1 undefined on input line 499.
+
+
+LaTeX Warning: Reference `fig.1-geodesicas_toro_params' on page 1 undefined on input line 501.
+
+Package marginnote Info: right page because not two side mode on input line 501.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 501.
+
+LaTeX Warning: Reference `fig.1-geodesicas_toro_params' on page 1 undefined on input line 501.
+
+<figuras/geodesicas_toro_params.pdf, id=414, 142.16112pt x 142.26149pt>
+File: figuras/geodesicas_toro_params.pdf Graphic file (type pdf)
+<use figuras/geodesicas_toro_params.pdf>
+Package pdftex.def Info: figuras/geodesicas_toro_params.pdf  used on input line 507.
+(pdftex.def)             Requested size: 157.48491pt x 157.59952pt.
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 507.
+See the caption package documentation for explanation.
+
+[21 <./figuras/geodesicas_esfera+0_0.pdf> <./figuras/geodesicas_toro+0_0.pdf>]
+LaTeX Font Info:    Font shape `OT1/cmss/m/it' in size <10.95> not available
+(Font)              Font shape `OT1/cmss/m/sl' tried instead on input line 511.
+
+
+LaTeX Warning: Reference `fig.1-geodesicas_toro_params' on page 1 undefined on input line 513.
+
+
+LaTeX Warning: Reference `fig.1-geodesicas_toro' on page 1 undefined on input line 513.
+
+[22 <./figuras/geodesicas_toro_params.pdf>]
+
+LaTeX Warning: Reference `eq.1-lagrangiano-libre' on page 1 undefined on input line 520.
+
+[23]
+Package marginnote Info: right page because not two side mode on input line 553.
+
+
+LaTeX Warning: Reference `eq.1-newton_christoffel' on page 1 undefined on input line 553.
+
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 553.
+
+LaTeX Warning: Reference `subsec.1newton' on page 1 undefined on input line 565.
+
+[24]
+Package marginnote Info: right page because not two side mode on input line 579.
+
+
+LaTeX Warning: Reference `subsec.1transformaciones' on page 1 undefined on input line 579.
+
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 579.
+<figuras/sistema_rotatorio.pdf, id=467, 142.26149pt x 153.09195pt>
+File: figuras/sistema_rotatorio.pdf Graphic file (type pdf)
+<use figuras/sistema_rotatorio.pdf>
+Package pdftex.def Info: figuras/sistema_rotatorio.pdf  used on input line 612.
+(pdftex.def)             Requested size: 142.26112pt x 153.09157pt.
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 612.
+See the caption package documentation for explanation.
+
+Package marginnote Info: right page because not two side mode on input line 614.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 614.
+
+LaTeX Warning: Reference `fig.1-sistema_rotatorio' on page 1 undefined on input line 614.
+
+[25]
+
+LaTeX Warning: Reference `eq.1-transformacion_componentes' on page 1 undefined on input line 632.
+
+Package marginnote Info: right page because not two side mode on input line 632.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 632.
+Package marginnote Info: right page because not two side mode on input line 638.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 638.
+
+LaTeX Warning: Reference `ex.1-galileo_noinercial_II' on page 1 undefined on input line 638.
+
+
+LaTeX Warning: Reference `ex.1-plano_coordenadas_polar' on page 1 undefined on input line 638.
+
+Package marginnote Info: right page because not two side mode on input line 646.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 646.
+[26 <./figuras/sistema_rotatorio.pdf>]
+Package marginnote Info: right page because not two side mode on input line 649.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 649.
+Package marginnote Info: right page because not two side mode on input line 649.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 649.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_vectores' on page 1 undefined on input line 651.
+
+
+LaTeX Warning: Reference `fig.1-galileo_boost' on page 1 undefined on input line 651.
+
+<figuras/galileo_boost.pdf, id=490, 142.26349pt x 142.26349pt>
+File: figuras/galileo_boost.pdf Graphic file (type pdf)
+<use figuras/galileo_boost.pdf>
+Package pdftex.def Info: figuras/galileo_boost.pdf  used on input line 655.
+(pdftex.def)             Requested size: 142.26312pt x 142.26312pt.
+
+LaTeX Warning: Reference `fig.1-galileo_boost' on page 1 undefined on input line 660.
+
+[27]
+
+LaTeX Warning: Reference `subsubsec.1galileo' on page 1 undefined on input line 664.
+
+[28 <./figuras/galileo_boost.pdf>]
+
+LaTeX Warning: Reference `subsec.1escalares' on page 1 undefined on input line 690.
+
+Package marginnote Info: right page because not two side mode on input line 690.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 690.
+
+LaTeX Warning: Reference `eq.1-etamunu' on page 1 undefined on input line 690.
+
+
+LaTeX Warning: Reference `subsec.1escalares' on page 1 undefined on input line 695.
+
+
+LaTeX Warning: Reference `eq.1-intervalo_esptemp' on page 1 undefined on input line 695.
+
+
+LaTeX Warning: Reference `eq.1-intervalo_esptemp' on page 1 undefined on input line 698.
+
+[29]
+
+LaTeX Warning: Reference `ex.1-galileo_noinercial_II' on page 1 undefined on input line 704.
+
+
+LaTeX Warning: Reference `ex.1-galileo_noinercial_I' on page 1 undefined on input line 704.
+
+
+LaTeX Warning: Reference `obs.1-invariancia' on page 1 undefined on input line 708.
+
+
+LaTeX Warning: Reference `subsubsec.1galileo' on page 1 undefined on input line 708.
+
+[30]
+
+LaTeX Warning: Reference `fig.1-lorentz_boost' on page 1 undefined on input line 741.
+
+
+LaTeX Warning: Reference `fig.1-galileo_boost' on page 1 undefined on input line 741.
+
+Package marginnote Info: right page because not two side mode on input line 743.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 743.
+
+LaTeX Warning: Reference `fig.1-lorentz_boost' on page 1 undefined on input line 743.
+
+<figuras/lorentz_boost.pdf, id=572, 142.26349pt x 142.26349pt>
+File: figuras/lorentz_boost.pdf Graphic file (type pdf)
+<use figuras/lorentz_boost.pdf>
+Package pdftex.def Info: figuras/lorentz_boost.pdf  used on input line 747.
+(pdftex.def)             Requested size: 142.26312pt x 142.26312pt.
+
+LaTeX Warning: Reference `fig.1-lorentz_boost' on page 1 undefined on input line 754.
+
+[31]
+
+LaTeX Warning: Reference `fig.1-lorentz_boost' on page 1 undefined on input line 756.
+
+
+LaTeX Warning: Reference `fig.1-lorentz_boost' on page 1 undefined on input line 756.
+
+[32 <./figuras/lorentz_boost.pdf>]
+
+LaTeX Warning: Reference `eq.1-longitud_camino' on page 1 undefined on input line 769.
+
+
+LaTeX Warning: Reference `subsec.1newton' on page 1 undefined on input line 776.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_componentes' on page 1 undefined on input line 776.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_componentes' on page 1 undefined on input line 790.
+
+Package marginnote Info: right page because not two side mode on input line 790.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 790.
+[33]
+Package marginnote Info: right page because not two side mode on input line 800.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 800.
+Package marginnote Info: right page because not two side mode on input line 807.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 807.
+
+
+LaTeX Warning: Reference `subsec.1escalares' on page 1 undefined on input line 811.
+
+Package marginnote Info: right page because not two side mode on input line 815.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 815.
+[34]
+Package marginnote Info: right page because not two side mode on input line 821.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 821.
+Package marginnote Info: right page because not two side mode on input line 836.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 836.
+ [35]
+Package marginnote Info: right page because not two side mode on input line 853.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 853.
+Package marginnote Info: right page because not two side mode on input line 857.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 857.
+Package marginnote Info: right page because not two side mode on input line 861.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 861.
+Package marginnote Info: right page because not two side mode on input line 876.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 876.
+ [36]
+
+LaTeX Warning: Reference `eq.1-EB_lorentz' on page 1 undefined on input line 898.
+
+
+LaTeX Warning: Reference `eq.1-EB_lorentz' on page 1 undefined on input line 902.
+
+
+LaTeX Warning: Reference `eq.1-EB_lorentz' on page 1 undefined on input line 912.
+
+
+LaTeX Warning: Reference `eq.1-E_moving' on page 1 undefined on input line 920.
+
+
+LaTeX Warning: Reference `eq.1-EB_lorentz' on page 1 undefined on input line 925.
+
+
+LaTeX Warning: Reference `eq.1-positions_rest_coordinates' on page 1 undefined on input line 925.
+
+
+LaTeX Warning: Reference `eq.1-E_moving' on page 1 undefined on input line 925.
+
+
+LaTeX Warning: Reference `fig.1-EB_lorentz' on page 1 undefined on input line 935.
+
+(figuras/EB_lorentz.tex
+<./figuras/EB_lorentz+0_0.pdf, id=684, 174.6525pt x 121.45375pt>
+File: ./figuras/EB_lorentz+0_0.pdf Graphic file (type pdf)
+<use ./figuras/EB_lorentz+0_0.pdf>
+Package pdftex.def Info: ./figuras/EB_lorentz+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 174.65207pt x 121.45343pt.
+File: ./figuras/EB_lorentz+0_0.pdf Graphic file (type pdf)
+<use ./figuras/EB_lorentz+0_0.pdf>
+Package pdftex.def Info: ./figuras/EB_lorentz+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 174.65207pt x 121.45343pt.
+<<./figuras/EB_lorentz+0.prc>>)
+Overfull \hbox (2.6699pt too wide) in paragraph at lines 940--940
+ [][] 
+ []
+
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 940.
+See the caption package documentation for explanation.
+
+[37] [38 <./figuras/EB_lorentz+0_0.pdf>]) (2-tensores.tex [39
+
+]
+
+LaTeX Warning: Reference `subsec.2repaso' on page 1 undefined on input line 7.
+
+
+LaTeX Warning: Reference `sec.1motivacion' on page 1 undefined on input line 12.
+
+Package marginnote Info: right page because not two side mode on input line 14.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 14.
+[40] [41]
+Package marginnote Info: right page because not two side mode on input line 64.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 64.
+
+
+LaTeX Warning: Reference `sec.1motivacion' on page 1 undefined on input line 67.
+
+Package marginnote Info: right page because not two side mode on input line 80.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 80.
+
+LaTeX Warning: Reference `subsec.1escalares' on page 1 undefined on input line 82.
+
+[42]
+Package marginnote Info: right page because not two side mode on input line 96.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 96.
+
+
+LaTeX Warning: Reference `subsec.1transformaciones' on page 1 undefined on input line 96.
+
+
+LaTeX Warning: Reference `ex.1-metrica_polares_R2' on page 1 undefined on input line 102.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_metrica' on page 1 undefined on input line 102.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_vectores' on page 1 undefined on input line 102.
+
+
+LaTeX Warning: Reference `eq.1-transformacion_componentes' on page 1 undefined on input line 102.
+
+
+LaTeX Warning: Reference `sec.3variedades' on page 1 undefined on input line 102.
+
+Package marginnote Info: right page because not two side mode on input line 108.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 108.
+Package marginnote Info: right page because not two side mode on input line 126.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 126.
+
+LaTeX Warning: Reference `sec.3variedades' on page 1 undefined on input line 138.
+
+[43]
+Package marginnote Info: right page because not two side mode on input line 144.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 144.
+ [44]
+Package marginnote Info: right page because not two side mode on input line 157.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 157.
+
+
+LaTeX Warning: Reference `subsec.1newton' on page 1 undefined on input line 159.
+
+Package marginnote Info: right page because not two side mode on input line 173.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 173.
+Package marginnote Info: right page because not two side mode on input line 177.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 177.
+Package marginnote Info: right page because not two side mode on input line 184.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 184.
+
+LaTeX Warning: Reference `eq.2riesz' on page 1 undefined on input line 186.
+
+
+LaTeX Warning: Reference `eq.2riesz' on page 1 undefined on input line 195.
+
+[45]
+Package marginnote Info: right page because not two side mode on input line 236.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 236.
+Package marginnote Info: right page because not two side mode on input line 241.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 241.
+ [46] [47]
+Package marginnote Info: right page because not two side mode on input line 300.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 300.
+ [48] [49]
+Package marginnote Info: right page because not two side mode on input line 403.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 403.
+ [50]
+Package marginnote Info: right page because not two side mode on input line 432.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 432.
+Package marginnote Info: right page because not two side mode on input line 444.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 444.
+
+
+LaTeX Warning: Reference `eq.2identity' on page 1 undefined on input line 444.
+
+[51]
+
+LaTeX Warning: Reference `sec.1motivacion' on page 1 undefined on input line 451.
+
+) (3-variedades.tex [52]
+Package marginnote Info: right page because not two side mode on input line 14.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 14.
+Package marginnote Info: right page because not two side mode on input line 15.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 15.
+Package marginnote Info: right page because not two side mode on input line 16.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 16.
+ (figuras/carta_localmentehomeomorfo.tex
+<./figuras/carta_localmentehomeomorfo+0_0.pdf, id=872, 145.54375pt x 96.36pt>
+File: ./figuras/carta_localmentehomeomorfo+0_0.pdf Graphic file (type pdf)
+<use ./figuras/carta_localmentehomeomorfo+0_0.pdf>
+Package pdftex.def Info: ./figuras/carta_localmentehomeomorfo+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 96.35974pt.
+File: ./figuras/carta_localmentehomeomorfo+0_0.pdf Graphic file (type pdf)
+<use ./figuras/carta_localmentehomeomorfo+0_0.pdf>
+Package pdftex.def Info: ./figuras/carta_localmentehomeomorfo+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 96.35974pt.
+<<./figuras/carta_localmentehomeomorfo+0.prc>>) [53 <./figuras/carta_localmentehomeomorfo+0_0.pdf>]
+Package marginnote Info: right page because not two side mode on input line 37.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 37.
+ (figuras/cambio_coordenadas.tex
+<./figuras/cambio_coordenadas+0_0.pdf, id=897, 174.6525pt x 141.52875pt>
+File: ./figuras/cambio_coordenadas+0_0.pdf Graphic file (type pdf)
+<use ./figuras/cambio_coordenadas+0_0.pdf>
+Package pdftex.def Info: ./figuras/cambio_coordenadas+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 174.65207pt x 141.5284pt.
+File: ./figuras/cambio_coordenadas+0_0.pdf Graphic file (type pdf)
+<use ./figuras/cambio_coordenadas+0_0.pdf>
+Package pdftex.def Info: ./figuras/cambio_coordenadas+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 174.65207pt x 141.5284pt.
+<<./figuras/cambio_coordenadas+0.prc>>)
+
+LaTeX Warning: Reference `sec.2tensores' on page 1 undefined on input line 51.
+
+
+LaTeX Warning: Reference `fig.1-trayectorias_tangente_S2' on page 1 undefined on input line 53.
+
+
+LaTeX Warning: Reference `sec.1motivacion' on page 1 undefined on input line 53.
+
+
+LaTeX Warning: Reference `fig.3-funcion_trayectoria' on page 1 undefined on input line 55.
+
+[54 <./figuras/cambio_coordenadas+0_0.pdf>]
+<figuras/funcion_trayectoria.pdf, id=921, 126.79169pt x 142.26349pt>
+File: figuras/funcion_trayectoria.pdf Graphic file (type pdf)
+<use figuras/funcion_trayectoria.pdf>
+Package pdftex.def Info: figuras/funcion_trayectoria.pdf  used on input line 59.
+(pdftex.def)             Requested size: 126.79137pt x 142.26312pt.
+
+
+LaTeX Warning: Reference `fig.1-trayectorias_tangente_S2' on page 1 undefined on input line 64.
+
+Package marginnote Info: right page because not two side mode on input line 72.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 72.
+[55 <./figuras/funcion_trayectoria.pdf>]
+Package marginnote Info: right page because not two side mode on input line 98.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 98.
+Package marginnote Info: right page because not two side mode on input line 98.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 98.
+ [56]
+
+LaTeX Warning: Reference `sec.1motivacion' on page 1 undefined on input line 111.
+
+Package marginnote Info: right page because not two side mode on input line 115.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 115.
+
+LaTeX Warning: Reference `sec.2tensores' on page 1 undefined on input line 122.
+
+[57]
+
+LaTeX Warning: Reference `eq.2-basedual' on page 1 undefined on input line 144.
+
+Package marginnote Info: right page because not two side mode on input line 148.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 148.
+[58]
+Package marginnote Info: right page because not two side mode on input line 156.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 156.
+ (figuras/toro_campo_vectorial.tex
+<./figuras/toro_campo_vectorial+0_0.pdf, id=999, 145.54375pt x 64.24pt>
+File: ./figuras/toro_campo_vectorial+0_0.pdf Graphic file (type pdf)
+<use ./figuras/toro_campo_vectorial+0_0.pdf>
+Package pdftex.def Info: ./figuras/toro_campo_vectorial+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 64.23984pt.
+File: ./figuras/toro_campo_vectorial+0_0.pdf Graphic file (type pdf)
+<use ./figuras/toro_campo_vectorial+0_0.pdf>
+Package pdftex.def Info: ./figuras/toro_campo_vectorial+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 64.23984pt.
+<<./figuras/toro_campo_vectorial+0.prc>>)
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 172.
+See the caption package documentation for explanation.
+
+Package marginnote Info: right page because not two side mode on input line 190.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 190.
+[59 <./figuras/toro_campo_vectorial+0_0.pdf>]
+
+LaTeX Warning: Reference `fig.3-forma_inexacta' on page 1 undefined on input line 221.
+
+
+LaTeX Warning: Reference `subsec.3integracion' on page 1 undefined on input line 221.
+
+Package marginnote Info: right page because not two side mode on input line 225.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 225.
+Package marginnote Info: right page because not two side mode on input line 225.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 225.
+<figuras/ejemplo_inexacta.pdf, id=1022, 142.26149pt x 142.26149pt>
+File: figuras/ejemplo_inexacta.pdf Graphic file (type pdf)
+<use figuras/ejemplo_inexacta.pdf>
+Package pdftex.def Info: figuras/ejemplo_inexacta.pdf  used on input line 235.
+(pdftex.def)             Requested size: 142.26112pt x 142.26112pt.
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 235.
+See the caption package documentation for explanation.
+
+
+LaTeX Warning: Command \dj invalid in math mode on input line 243.
+
+
+LaTeX Warning: Command \dj invalid in math mode on input line 243.
+
+
+LaTeX Warning: Command \dj invalid in math mode on input line 245.
+
+
+LaTeX Warning: Command \dj invalid in math mode on input line 245.
+
+[60]
+
+LaTeX Warning: Reference `fig.3-transporte_S2' on page 1 undefined on input line 254.
+
+[61 <./figuras/ejemplo_inexacta.pdf>] (figuras/transporte_paralelo_S2.tex
+<./figuras/transporte_paralelo_S2+0_0.pdf, id=1045, 145.54375pt x 145.54375pt>
+File: ./figuras/transporte_paralelo_S2+0_0.pdf Graphic file (type pdf)
+<use ./figuras/transporte_paralelo_S2+0_0.pdf>
+Package pdftex.def Info: ./figuras/transporte_paralelo_S2+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 145.54338pt.
+File: ./figuras/transporte_paralelo_S2+0_0.pdf Graphic file (type pdf)
+<use ./figuras/transporte_paralelo_S2+0_0.pdf>
+Package pdftex.def Info: ./figuras/transporte_paralelo_S2+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 145.54338pt.
+<<./figuras/transporte_paralelo_S2+0.prc>>)
+
+LaTeX Warning: Reference `sec.4curvatura' on page 1 undefined on input line 263.
+
+Package marginnote Info: right page because not two side mode on input line 275.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 275.
+Package marginnote Info: right page because not two side mode on input line 306.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 306.
+Package marginnote Info: right page because not two side mode on input line 306.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 306.
+(figuras/paraboloide_hiperbolico.tex
+<./figuras/paraboloide_hiperbolico+0_0.pdf, id=1056, 145.54375pt x 141.52875pt>
+File: ./figuras/paraboloide_hiperbolico+0_0.pdf Graphic file (type pdf)
+<use ./figuras/paraboloide_hiperbolico+0_0.pdf>
+Package pdftex.def Info: ./figuras/paraboloide_hiperbolico+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 141.5284pt.
+File: ./figuras/paraboloide_hiperbolico+0_0.pdf Graphic file (type pdf)
+<use ./figuras/paraboloide_hiperbolico+0_0.pdf>
+Package pdftex.def Info: ./figuras/paraboloide_hiperbolico+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 141.5284pt.
+<<./figuras/paraboloide_hiperbolico+0.prc>>)
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 328.
+See the caption package documentation for explanation.
+
+[62 <./figuras/transporte_paralelo_S2+0_0.pdf>] [63 <./figuras/paraboloide_hiperbolico+0_0.pdf>]
+
+LaTeX Warning: Reference `eq.1-intervalo_esptemp_infinitesimal' on page 1 undefined on input line 336.
+
+Package marginnote Info: right page because not two side mode on input line 384.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 384.
+[64
+
+] [65]
+Package marginnote Info: right page because not two side mode on input line 398.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 398.
+Package marginnote Info: right page because not two side mode on input line 414.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 414.
+Package marginnote Info: right page because not two side mode on input line 416.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 416.
+Package marginnote Info: right page because not two side mode on input line 423.
+
+
+Package amsmath Warning: Foreign command \atopwithdelims;
+(amsmath)                \frac or \genfrac should be used instead
+(amsmath)                 on input line 423.
+
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 423.
+Package marginnote Info: right page because not two side mode on input line 435.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 435.
+[66] [67]
+Package marginnote Info: right page because not two side mode on input line 490.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 490.
+Package marginnote Info: right page because not two side mode on input line 506.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 506.
+ [68]) (4-curvatura.tex [69]
+
+LaTeX Warning: Reference `ej.3-metrica_paraboloide' on page 1 undefined on input line 7.
+
+Package marginnote Info: right page because not two side mode on input line 7.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 7.
+Package marginnote Info: right page because not two side mode on input line 20.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 20.
+[70]
+Package marginnote Info: right page because not two side mode on input line 32.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 32.
+
+
+LaTeX Warning: Reference `subsec.3tensores' on page 1 undefined on input line 55.
+
+Package marginnote Info: right page because not two side mode on input line 70.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 70.
+[71]
+
+LaTeX Warning: Reference `fig.4-conexion_peculiarR2' on page 1 undefined on input line 101.
+
+<figuras/conexionR2.pdf, id=1183, 142.26149pt x 142.26149pt>
+File: figuras/conexionR2.pdf Graphic file (type pdf)
+<use figuras/conexionR2.pdf>
+Package pdftex.def Info: figuras/conexionR2.pdf  used on input line 107.
+(pdftex.def)             Requested size: 142.26112pt x 142.26112pt.
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 107.
+See the caption package documentation for explanation.
+
+[72]
+
+LaTeX Warning: Reference `ej.4-conexion_peculiarR2' on page 1 undefined on input line 112.
+
+
+LaTeX Warning: Reference `ej.4-conexion_trivialR2' on page 1 undefined on input line 112.
+
+
+LaTeX Warning: Reference `ej.4-conexion_peculiarR2' on page 1 undefined on input line 114.
+
+
+LaTeX Warning: Reference `ej.4-conexion_trivialR2' on page 1 undefined on input line 114.
+
+[73 <./figuras/conexionR2.pdf>]
+
+LaTeX Warning: Reference `eq.4-christoffel' on page 1 undefined on input line 135.
+
+
+LaTeX Warning: Reference `eq.4-transporte_paralelo' on page 1 undefined on input line 142.
+
+
+LaTeX Warning: Reference `ej.4-conexion_peculiarR2' on page 1 undefined on input line 150.
+
+[74]
+
+LaTeX Warning: Reference `eq.4-transporte_paralelo' on page 1 undefined on input line 185.
+
+Package marginnote Info: right page because not two side mode on input line 193.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 193.
+Package marginnote Info: right page because not two side mode on input line 207.
+
+LaTeX Warning: Reference `ej.4-conexion_peculiarR2' on page 1 undefined on input line 207.
+
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 207.
+
+LaTeX Warning: Reference `fig.3-transporte_S2' on page 1 undefined on input line 213.
+
+
+LaTeX Warning: Reference `fig.4-transporteS2' on page 1 undefined on input line 223.
+
+(figuras/transporteS2.tex
+<./figuras/transporteS2+0_0.pdf, id=1217, 145.54375pt x 145.54375pt>
+File: ./figuras/transporteS2+0_0.pdf Graphic file (type pdf)
+<use ./figuras/transporteS2+0_0.pdf>
+Package pdftex.def Info: ./figuras/transporteS2+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 145.54338pt.
+File: ./figuras/transporteS2+0_0.pdf Graphic file (type pdf)
+<use ./figuras/transporteS2+0_0.pdf>
+Package pdftex.def Info: ./figuras/transporteS2+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 145.54338pt.
+<<./figuras/transporteS2+0.prc>>)
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 229.
+See the caption package documentation for explanation.
+
+
+LaTeX Warning: Reference `eq.4-transporte_integral' on page 1 undefined on input line 250.
+
+Package marginnote Info: right page because not two side mode on input line 264.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 264.
+Package marginnote Info: right page because not two side mode on input line 276.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 276.
+
+LaTeX Warning: Reference `eq.4-exampleb' on page 1 undefined on input line 287.
+
+
+LaTeX Warning: Reference `eq.4-examplea' on page 1 undefined on input line 287.
+
+[75] [76 <./figuras/transporteS2+0_0.pdf>] [77] [78]
+
+LaTeX Warning: Reference `ej.4-conexion_peculiarR2' on page 1 undefined on input line 321.
+
+
+LaTeX Warning: Reference `fig.4-conexion_torsion' on page 1 undefined on input line 321.
+
+<figuras/conexion_torsion.pdf, id=1263, 142.26149pt x 106.69862pt>
+File: figuras/conexion_torsion.pdf Graphic file (type pdf)
+<use figuras/conexion_torsion.pdf>
+Package pdftex.def Info: figuras/conexion_torsion.pdf  used on input line 327.
+(pdftex.def)             Requested size: 142.26112pt x 106.69835pt.
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 327.
+See the caption package documentation for explanation.
+
+
+LaTeX Warning: Reference `ej.4-conexion_peculiarR2' on page 1 undefined on input line 327.
+
+
+LaTeX Warning: Reference `ej.4-conexion_peculiarR2' on page 1 undefined on input line 327.
+
+
+LaTeX Warning: Reference `ej.4-conexion_peculiarR2' on page 1 undefined on input line 329.
+
+[79 <./figuras/conexion_torsion.pdf>]
+
+LaTeX Warning: Reference `eq.4-transporte_paralelo' on page 1 undefined on input line 353.
+
+Package marginnote Info: right page because not two side mode on input line 377.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 377.
+
+LaTeX Warning: Reference `eq.4-transporte_paralelo' on page 1 undefined on input line 381.
+
+[80]
+Package marginnote Info: right page because not two side mode on input line 396.
+
+
+LaTeX Warning: Reference `eq.4-christoffel_transformacion' on page 1 undefined on input line 396.
+
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 396.
+
+LaTeX Warning: Reference `ej.4-conexión_esfera' on page 1 undefined on input line 406.
+
+Package marginnote Info: right page because not two side mode on input line 415.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 415.
+[81]
+
+LaTeX Warning: Reference `eq.4-transporte_paralelo' on page 1 undefined on input line 469.
+
+[82]
+
+LaTeX Warning: Reference `eq.4-christoffel_levi_civita' on page 1 undefined on input line 475.
+
+
+LaTeX Warning: Reference `eq.4-geodesica' on page 1 undefined on input line 475.
+
+
+LaTeX Warning: Reference `eq.1-newton_christoffel' on page 1 undefined on input line 475.
+
+
+LaTeX Warning: Reference `subsec.1escalares' on page 1 undefined on input line 477.
+
+
+LaTeX Warning: Reference `eq.4-geodesica' on page 1 undefined on input line 477.
+
+Package marginnote Info: right page because not two side mode on input line 479.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 479.
+
+LaTeX Warning: Reference `eq.4-geodesica' on page 1 undefined on input line 508.
+
+[83]
+Package marginnote Info: right page because not two side mode on input line 516.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 516.
+ [84]
+
+LaTeX Warning: Reference `eq.4-derivadacovariante' on page 1 undefined on input line 558.
+
+[85]
+
+LaTeX Warning: Reference `eq.4-christoffel_euclideo' on page 1 undefined on input line 576.
+
+[86]
+
+LaTeX Warning: Reference `ej.4-electrostatica_covariante' on page 1 undefined on input line 613.
+
+Package marginnote Info: right page because not two side mode on input line 617.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 617.
+
+LaTeX Warning: Reference `subsubsec.4christoffel' on page 1 undefined on input line 628.
+
+[87]
+Package marginnote Info: right page because not two side mode on input line 666.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 666.
+ [88]
+Package marginnote Info: right page because not two side mode on input line 683.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 683.
+Package marginnote Info: right page because not two side mode on input line 689.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 689.
+ [89]
+Package marginnote Info: right page because not two side mode on input line 717.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 717.
+
+
+LaTeX Warning: Reference `fig.4-cono_geodesico_esfera' on page 1 undefined on input line 730.
+
+(figuras/cono_geodesico_esfera.tex
+<./figuras/cono_geodesico_esfera+0_0.pdf, id=1394, 145.54375pt x 92.345pt>
+File: ./figuras/cono_geodesico_esfera+0_0.pdf Graphic file (type pdf)
+<use ./figuras/cono_geodesico_esfera+0_0.pdf>
+Package pdftex.def Info: ./figuras/cono_geodesico_esfera+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 92.34476pt.
+File: ./figuras/cono_geodesico_esfera+0_0.pdf Graphic file (type pdf)
+<use ./figuras/cono_geodesico_esfera+0_0.pdf>
+Package pdftex.def Info: ./figuras/cono_geodesico_esfera+0_0.pdf  used on input line 15.
+(pdftex.def)             Requested size: 145.54338pt x 92.34476pt.
+<<./figuras/cono_geodesico_esfera+0.prc>>)
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 736.
+See the caption package documentation for explanation.
+
+Package marginnote Info: right page because not two side mode on input line 738.
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 738.
+[90]) [91 <./figuras/cono_geodesico_esfera+0_0.pdf>]
+
+Package media9 Warning: Rerun to get internal references right!
+
+
+LaTeX Warning: Hook 'shipout/lastpage' executed on wrong page (1 not 92).
+               Rerun to correct this.
+
+(notas_geo_dif.aux
+LaTeX Info: Redefining \. on input line 16.
+LaTeX Info: Redefining \% on input line 16.
+Package cleveref Info: loaded `spanish' language definitions on input line 16.
+)
+ ***********
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-05-26>
+ ***********
+
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+ ) 
+Here is how much of TeX's memory you used:
+ 36782 strings out of 467509
+ 730034 string characters out of 5408780
+ 1208557 words of memory out of 5000000
+ 64380 multiletter control sequences out of 15000+600000
+ 662553 words of font info for 346 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 103i,22n,111p,1996b,1307s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+pdfTeX warning (dest): name{Hfootnote.54} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{Hfootnote.51} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{Hfootnote.36} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{Hfootnote.16} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{Hfootnote.7} has been referenced but does not exist, replaced by a fixed one
+
+<C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx6.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx8.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx9.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cmextra/cmex8.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cmextra/cmex9.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi5.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmib10.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cmextra/cmmib8.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cmextra/cmmib9.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr5.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss10.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss8.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss9.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmssbx10.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmssi10.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmssi8.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmssi9.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy5.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy9.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti7.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti8.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti9.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt10.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/euler/eufm10.pfb><C:/Users/10921/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on notas_geo_dif.pdf (92 pages, 6304297 bytes).
+PDF statistics:
+ 1777 PDF objects out of 2073 (max. 8388607)
+ 539 named destinations out of 1000 (max. 500000)
+ 62795 words of extra memory for PDF output out of 74296 (max. 10000000)
+
