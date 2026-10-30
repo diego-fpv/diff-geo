@@ -41,7 +41,7 @@ Estos axiomas están detrás de toda la intución que tenemos de álgebra lineal
 Hay, por supuesto, muchos más. 
 
 Existen algunos conceptos importantes que se siguen de las reglas anteriores; pasemos por ellos rápidamente. En concreto, decimos que un conjunto de vectores \(\{\mathbf{v}_i\}_{i=1}^n\) es \emph{linealmente dependiente} si existen \(
-n\) coeficientes \(\alpha^i\neq0\) tales que \(\alpha^i\mathbf{v}_i = \mathbf{0}\)\footnote{Recuerda que usamos la notación de suma implícita.}. Por contra, los vectores de \(\{\mathbf{v}_i\}_{i=1}^n\) son \emph{linealmente independientes} si \(\alpha^i\mathbf{v}_i=\mathbf{0}\implies \alpha^i=0\ \forall\, i=1, 2, ..., n\). Otro concepto fundamental es la existencia de \emph{bases}. Una \emph{base} \(\mathfrak{B}\) es un conjunto de vectores linealmente independientes tal que cualquier vector de \(V\) se puede escribir como combinación lineal de elementos de \(\mathfrak{B}\), que además es única. Al número de elementos de la base se lo conoce como la \emph{dimensión} de \(V\). El último concepto importante es el de \emph{isomorfismo} lineal entre espacios vectoriales. Sean \(V\) y \(W\) espacios vectoriales, si existe un mapa biyectivo \(T:V\rightarrow W\) que preserva la estructura lineal, esto es, que cumple \(T(\alpha^i\mathbf{v}_i) = \alpha^iT(\mathbf{v}_i)\), diremos que \(T\) es un isomorfismo entre \(V\) y \(W\). Si \(W=V\), se usa el término \emph{automorfismo} lineal.
+n\) coeficientes \(\alpha^i\neq0\) tales que \(\alpha^i\mathbf{v}_i = \mathbf{0}\)\footnote{Recuerda que usamos la notación de suma implícita.}. Por contra, los vectores de \(\{\mathbf{v}_i\}_{i=1}^n\) son \emph{linealmente independientes} si \(\alpha^i\mathbf{v}_i=\mathbf{0}\implies \alpha^i=0\ \forall\, i=1, 2, ..., n\). Otro concepto fundamental es la existencia de \emph{bases}. Una \emph{base} \(\mathfrak{B}\) es un conjunto de vectores linealmente independientes tal que cualquier vector de \(V\) se puede escribir como combinación lineal de elementos de \(\mathfrak{B}\), que además es única. Al número de elementos de la base se lo conoce como la \emph{dimensión} de \(V\). El último concepto importante es el de \emph{isomorfismo} lineal entre espacios vectoriales. Sean \(V\) y \(W\) espacios vectoriales, si existe un mapa biyectivo \(T:V\rightarrow W\) que preserva la estructura lineal, esto es, que cumple \(T(\alpha^i\mathbf{v}_i) = \alpha^iT(\mathbf{v}_i)\), diremos que \(T\) es un isomorfismo entre \(V\) y \(W\). Si \(W=V\), se usa el término \emph{automorfismo} lineal. \marginexercise[3cm]{Demuestra que si la descomposición de un vector en un conjunto no es única, entonces el conjunto es linealmente independiente.}
 
 Fijémonos en que no hemos hablado en ningún momento de nociones tan ``naturales'' como la norma de un vector o el producto interno. Lo cierto es que no son propiedades intrínsecas al álgebra lineal. Son operaciones que proporcionan estructura adicional. Esta estructura establece una jerarquía de los tipos de espacios vectoriales, y se han escrito ríos de tinta sobre estos asuntos. Aquí únicamente vamos a mencionar un par de ideas para situarnos. Dado un espacio vectorial con las operaciones de antes, podemos definir encima (i) una topología, (ii) una métrica,\footnote{La métrica y la topología se pueden definir también para espacios sin estructura vectorial.} (iii) una norma o (iv) un producto interno:
 \begin{myitemize}
@@ -61,7 +61,7 @@ La relación entre espacios vectoriales con cada tipo de estructura es la siguie
     \impliedby
     \text{producto interno/escalar}
 \end{equation*}
-Todo producto interno define una norma, toda norma define una métrica, y toda métrica define una topología; al revés no. Hay topologías que no admiten ninguna métrica, métricas que no admiten ninguna norma, y normas que no salen de ningún producto interior. Los detalles no importan para nuestros propósitos, pero ahora por lo menos estamos situados. Además, podemos ``desmitificar'' un poco el término de \emph{espacios de Hilbert} que tanto se oye en mecánica cuántica: un espacio de Hilbert es un espacio vectorial con producto interno completo. Lo único nuevo aquí es lo de completo, pero no supone ninguna preocupación para nosotros.\rnote{Completitud (métrica)}{Un espacio métrico \(V\) es completo si toda sucesión de Cauchy en \(V\) converge en \(V\). Una sucesión \((x_n)\) es de Cauchy si \(\forall\,\varepsilon>0\ \exists\, N\) tal que \(d(x_n,x_m)<\epsilon\ \forall\, n,m>N.\)} Afortunadamente, los espacios vectoriales con producto interno de dimensión finita, que son los únicos que nos importan en este curso, son automáticamente completos: siempre trabajaremos con espacios de Hilbert. 
+Todo producto interno define una norma, toda norma define una métrica, y toda métrica define una topología; al revés no. Hay topologías que no admiten ninguna métrica, métricas que no admiten ninguna norma, y normas que no salen de ningún producto interior. Los detalles no importan para nuestros propósitos, pero ahora por lo menos estamos situados. Además, podemos ``desmitificar'' un poco el término de \emph{espacios de Hilbert} que tanto se oye en mecánica cuántica: un espacio de Hilbert es un espacio vectorial con producto interno completo. Lo único nuevo aquí es lo de completo, pero no supone ninguna preocupación para nosotros.\rnote{Completitud (métrica)}{Un espacio métrico \(V\) es completo si toda sucesión de Cauchy en \(V\) converge en \(V\). Una sucesión \((x_n)\) es de Cauchy si \(\forall\,\varepsilon>0\ \exists\, N\) tal que \(d(x_n,x_m)<\varepsilon\ \forall\, n,m>N.\)} Afortunadamente, los espacios vectoriales con producto interno de dimensión finita, que son los únicos que nos importan en este curso, son automáticamente completos: siempre trabajaremos con espacios de Hilbert. 
 
 Aclarada la terminología, vamos ahora a entrar en los detalles de dos conceptos fundamentales:
 \paragraph{Producto escalar} En la \cref{sec.1motivacion} ya nos encontramos al producto escalar. Es una aplicación que toma dos vectores y devuelve un real, \(g:V\times V\rightarrow \mathbb{R}\), y que cumple las siguientes propiedades:
@@ -149,7 +149,7 @@ Analicemos este invento un poco más. Para empezar, observemos que la combinaci�
 \end{equation*}
 es una aplicación lineal de \(V\) en \(\mathbb{R}\). De aquí se desprende que las formas lineales viven en su propio espacio vectorial \(V^*\), al que comúnmente nos referimos como espacio dual. Es por ello que a las formas lineales también se la puede llamar vectores duales.
 
-Como buen espacio vectorial que es el dual, podemos encontrar conjuntos de formas lineales que sean bases de \(V^*\). Además, la relación íntima entre \(V\) y \(V^*\), permite construir una base del segundo a partir de una base del primero. Consideremos \(\mathfrak{B}=\{\mathbf{e}_i\}_{i=1}^n\), base de \(V\). Tomando aquellas formas que cumplan 
+Como buen espacio vectorial que es, podemos encontrar conjuntos de formas lineales que sean bases de \(V^*\). Además, la relación íntima entre \(V\) y \(V^*\), permite construir una base del segundo a partir de una base del primero. Consideremos \(\mathfrak{B}=\{\mathbf{e}_i\}_{i=1}^n\), base de \(V\). Tomando aquellas formas que cumplan 
 \begin{equation}
     \label{eq.2-basedual}
     \boldsymbol{\epsilon}^j(\mathbf{e}_i) = \delta_{i}^j, 
@@ -196,7 +196,7 @@ Poniendo ambas ecuaciones a la luz de la \cref{eq.2riesz} vemos que
 \begin{equation}
     \omega_i = g_{ij}(w_{\boldsymbol{\omega}})^j,
 \end{equation}
-es decir, que las componentes de \(\boldsymbol{\omega}\) salen de contraer la métrica con el vector \(\mathbf{w}_{\boldsymbol{\omega}}\). A este proceso se lo conoce simplemente como ``bajar el índice'' pero, como vemos, lleva una serie de detalles matemáticos detrás. Es tan común esta operación que, en lo que sigue, no nos molestaremos generalmente en usar un símbolo nuevo para la forma lineal asociada al vector \(\mathbf{w}_{\boldsymbol{\omega}}\). Es decir, tenemos un vector \(\mathbf{w}=w^i\mathbf{e}_i\). Al vector \(\mathbf{w}\) le asociamos la forma lineal \(\mathbf{w}=w_j \boldsymbol{\epsilon}^j\), mismo nombre, mediante el teorema de Riesz, donde \(g_{ij} w^j = w_i\).
+es decir, que las componentes de \(\boldsymbol{\omega}\) salen de contraer la métrica con el vector \(\mathbf{w}_{\boldsymbol{\omega}}\). A este proceso se lo conoce simplemente como ``bajar el índice'' pero, como vemos, lleva una serie de detalles matemáticos detrás. Es tan común esta operación que, en lo que sigue, no nos molestaremos generalmente en usar un símbolo nuevo para la forma lineal asociada al vector \(\mathbf{w}_{\boldsymbol{\omega}}\). Es decir, dado un vector \(\mathbf{w}=w^i\mathbf{e}_i\), le asociamos la forma lineal \(\mathbf{w}=w_j \boldsymbol{\epsilon}^j\), con el mismo nombre, mediante el teorema de Riesz, donde \(g_{ij} w^j = w_i\).
 
 \begin{example}
     {Bajada y subida de índices
@@ -215,11 +215,11 @@ es decir, que las componentes de \(\boldsymbol{\omega}\) salen de contraer la m�
         \right.
     \end{equation}
     
-    En concreto, podemos buscar así la forma lineal \(\boldsymbol{\omega}_{\mathbf{e}_1}\) asociada al vector \(\mathbf{e}_1 = 1\mathbf{e}_1 + 0\mathbf{e}_2\):\footnote{Observa que la forma asociada a \(\mathbf{e}_i\) que obtenemos bajando índices con la métrica no es \(\boldsymbol{\epsilon}^i\), aunque uno pudiera pensar que sí. En realidad, \(\boldsymbol{\epsilon}^i\) debe estar asociado a un vector perpendicular a \(\mathbf{e}_i\).}
+    En concreto, podemos buscar así la forma lineal \(\boldsymbol{\omega}_{\mathbf{e}_1}\) asociada al vector \(\mathbf{e}_1 = 1\mathbf{e}_1 + 0\mathbf{e}_2\):\footnote{Observa que la forma asociada a \(\mathbf{e}_i\) que obtenemos bajando índices con la métrica no es \(\boldsymbol{\epsilon}^i\), aunque uno pudiera pensar que sí. En realidad, \(\boldsymbol{\epsilon}^i\) debe estar asociado a un vector perpendicular a \(\mathbf{e}_j, \forall\, j\ne i\).}
     \begin{equation}
         \left\{
             \begin{aligned}
-                (\omega_{\mathbf{e}_1})_1 &= 9\cdot 1 + 2\cdot 0 = 9 = _g{11}\\
+                (\omega_{\mathbf{e}_1})_1 &= 9\cdot 1 + 2\cdot 0 = 9 = g_{11}\\
                 (\omega_{\mathbf{e}_1})_2 &= 2\cdot 1 + 1/4\cdot 0 = 2 = g_{12}
             \end{aligned}
         \right.
@@ -270,7 +270,7 @@ Vemos, pues, que hay una relación íntima entre \(\boldsymbol{\upsilon}_{\mathb
     \end{align*}
     Esta forma lineal actúa sobre \(\mathbf{u} = u^i\mathbf{e}_i\in V\) igual que el vector \(\mathbf{v}\) con el producto escalar:
     \begin{equation*}
-        v_j\boldsymbol{\epsilon}^j(u^i\mathbf{e}_i)= v_ju^i \delta_i^j = v_i u^i = g_{ij}v^j u^i = g(\mathbf{v},\mathbf{u}).
+        \mathbf{v}(u^i\mathbf{e}_i)= v_ju^i \delta_i^j = v_i u^i = g_{ij}v^j u^i = g(\mathbf{v},\mathbf{u}).
     \end{equation*}
 
     Además, la correspondencia entre \(V\) y \(V^{**}\) nos permite escribir \(\mathbf{e}_i(\boldsymbol{\epsilon}^j) = \delta_i^j\), con lo que 
@@ -286,7 +286,7 @@ Cuando encontramos tensores en física, habitualmente vemos expresiones que invo
 \begin{equation}
     \tensor{T}{^i^j_k^l_m}.
 \end{equation}
-Este objeto tiene 2 índices contravariantes, luego uno covariante, seguido de otro contravariante y finalmente un índice covariante. Por suerte, la intuición detrás es más sencilla de lo que a primera vista parece, y generaliza todo lo que hemos visto en la sección. No obstante, antes de meternos de lleno en la definición, tenemos que introducir el producto tensorial.
+Este objeto tiene 2 índices contravariantes, luego uno covariante, seguido de otro contravariante y finalmente un índice covariante. Por suerte, la intuición detrás es más sencilla de lo que a primera vista parece y generaliza todo lo que hemos visto en la sección. No obstante, antes de meternos de lleno en la definición, tenemos que introducir el producto tensorial.
 
 \paragraph{Producto tensorial} Supongamos que tenemos dos espacios vectoriales \(U\) y \(V\), con bases \(\mathfrak{B}_U = \{\mathbf{u}_i\}_{i=1}^{\dim{U}}\) y \(\mathfrak{B}_V = \{\mathbf{v}_j\}_{j=1}^{\dim{V}}\). Definimos su producto tensorial \(W = U\otimes V\) como 
 \begin{equation}
@@ -314,13 +314,13 @@ De alguna manera, el producto tensorial aglutina dos espacios vectoriales en uno
     \begin{equation*}
         \mathbb{R}\times\mathbb{R}^2 = \{\alpha \mathbf{u} + \beta^1\mathbf{v}_1 + \beta^2\mathbf{v}_2,\ \forall\, \alpha,\beta,\gamma\in\mathbb{R}\} = \mathbb{R}^3.
     \end{equation*}
-    En otras palabras, a \(\mathbb{R}\) le sumamos dos dimensiones adicionales linealmente independientes, lo que nos lleva al espacio euclídeo \(\mathbb{R}^3\). En la notación de arrays habitual es como añadir nuevas componentes al vector columna \(\mathbb{R}\times\mathbb{R}^2=\{(\alpha,\beta^1,\beta^2)^\mathrm{t}\}\). El producto tensorial, en cambio, lo construimos de otro modo:
+    En otras palabras, a \(\mathbb{R}\) le sumamos dos dimensiones adicionales linealmente independientes, lo que nos lleva al espacio euclídeo \(\mathbb{R}^3\). En la notación de \textit{arrays} habitual es como añadir nuevas componentes al vector columna \(\mathbb{R}\times\mathbb{R}^2=\{(\alpha,\beta^1,\beta^2)^\mathrm{t}\}\). El producto tensorial, en cambio, lo construimos de otro modo:
     \begin{equation*}
         U\otimes V = \text{span}\{\mathbf{u}\otimes\mathbf{v}_1, \mathbf{u}\otimes\mathbf{v}_2\}.
     \end{equation*}
     Es decir, \(U\otimes V = \{\alpha^1\mathbf{u}\otimes\mathbf{v}_1 + \alpha^2\mathbf{u}\otimes\mathbf{v}_2,\ \forall\, \alpha^1,\alpha^2\in\mathbb{R}\}\), que es de hecho isomorfo a \(\mathbb{R}^2\). Como vemos, cada elemento de las combinaciones lineales tiene \(\mathbf{u}\) y \(\mathbf{v}_i\) en compartimentos separados, pero aparecen siempre juntos. El producto cartesiano es como una ``suma'', mientras que el producto tensorial sí se comporta más como un ``producto''.
 
-    Sin que sirva de precedente, vamos a terminar de ilustrar la diferencia usando la notación de arrays. Para que tenga más gracia, miremos ahora el caso \(U=\mathbb{R}^3\) y \(V=\mathbb{R}^2\). Sean 
+    Sin que sirva de precedente, vamos a terminar de ilustrar la diferencia usando la notación de \textit{arrays}. Para que tenga más gracia, miremos ahora el caso \(U=\mathbb{R}^3\) y \(V=\mathbb{R}^2\). Sean 
     \begin{equation*}
         \mathbf{u} = \begin{pmatrix}
             u^1, u^2, u^3
@@ -377,7 +377,7 @@ esto es, un elemento del espacio vectorial que resulta de hacer todos esos produ
 \end{equation}
 Es aquí donde por fin apreciamos la ligereza que aporta a nuestra dieta la suma implícita. Si tuviéramos que especificar las sumas, habría que poner \(n+m\) sumatorios; a nadie le apetece poner \(n+m\) sumatorios.
 
-Por supuesto, podemos considerar diferentes combinaciones de \(V\)s y \(V^*\)s; no está prohibido. Así, \(\tensor{T}{^i_j^k_l}\) podrían ser las componentes de un tensor \(\in V\otimes V^*\otimes V\otimes V^*\), que actúa sobre elementos de \(V^*\times V\times V^*\times V\). Un apunte que no debemos olvidar es que el producto tensorial es no conmutativo. Para empezar, \(V\otimes V^*\) no es lo mismo que \(V^* \otimes V\). Son espacios equivalentes porque contienen la misma información, pero ordenada de manera distinta. Olvidarse del orden da lugar a inconsistencias. Al nivel de los vectores individuales, \(\mathbf{u}\otimes\mathbf{v}\neq \mathbf{v}\otimes\mathbf{u}\) porque, para empezar, \(\mathbf{u}\) y \(\mathbf{v}\) no tienen por qué pertenecer al mismo espacio vectorial siquiera. Pero incluso si \(\mathbf{u}\) y \(\mathbf{v}\) son ambos vectores de \(V\), el producto no conmuta. Veámoslo en el siguiente ejemplo:
+Por supuesto, podemos considerar diferentes combinaciones de \(V\)s y \(V^*\)s; no está prohibido. Así, \(\tensor{T}{^i_j^k_l}\) podrían ser las componentes de un tensor \(\in V\otimes V^*\otimes V\otimes V^*\) que actúa sobre elementos de \(V^*\times V\times V^*\times V\). Un apunte que no debemos olvidar es que el producto tensorial es no conmutativo. Para empezar, \(V\otimes V^*\) no es lo mismo que \(V^* \otimes V\). Son espacios equivalentes porque contienen la misma información, pero ordenada de manera distinta. Olvidarse del orden da lugar a inconsistencias. Al nivel de los vectores individuales, \(\mathbf{u}\otimes\mathbf{v}\neq \mathbf{v}\otimes\mathbf{u}\) porque, para empezar, \(\mathbf{u}\) y \(\mathbf{v}\) no tienen por qué pertenecer al mismo espacio vectorial siquiera. Pero incluso si \(\mathbf{u}\) y \(\mathbf{v}\) son ambos vectores de \(V\), el producto no conmuta. Veámoslo en el siguiente ejemplo:
 
 \begin{example}
     {El producto tensorial no conmuta
@@ -399,7 +399,7 @@ Por supuesto, podemos considerar diferentes combinaciones de \(V\)s y \(V^*\)s; 
 
 Antes de ver algunos ejemplos de tensores, detengámonos a discutir algunas propiedades importantes.
 \begin{myitemize}
-    \item Subida y bajada de índices. Igual que con los vectores y las formas lineales, podemos subir y bajar índices en un tensor aplicando la métrica o su inversa. Por ejemplo, en \(g^{im}g_{kn}\tensor{T}{_m^j^n^l}\tensor{T}{^i^j_k^l}\) hemos subido el primer índice y bajado el tercero.
+    \item Subida y bajada de índices. Igual que con los vectores y las formas lineales, podemos subir y bajar índices en un tensor aplicando la métrica o su inversa. Por ejemplo, en \(g^{im}g_{kn}\tensor{T}{_m^j^n^l} = \tensor{T}{^i^j_k^l}\) hemos subido el primer índice y bajado el tercero.
     \item Contracción de índices. A partir de un tensor con al menos un índice contravariante y otro covariante, podemos construir un tensor relacionado mediante la contracción de índices, que consiste en tomar la traza sobre dichos índices: \(\tensor{T}{^i_j^k}\rightarrow\tensor{T}{^i_i^k} = t^k\).\marginexercise{Convéncete de que esto es, efectivamente, como tomar la traza de una matriz.}
     \item Cambio de base. Si hacemos un cambio de base simultáneo en todos los espacios vectoriales dentro del producto tensorial, dado por 
     \begin{equation}
@@ -421,15 +421,15 @@ Los físicos, en la pereza descuidada que nos caracteriza a ojos de un matemáti
 
 \paragraph{Ejemplos de tensores} Siguiendo con la desmitificación del mundo de los tensores, presentamos aquí algunos ejemplos.
 \begin{myitemize}
-    \item Cualquier vector es un tensor de rango \((1, 0)\), que actúa sobre vectores duales.
-    \item Cualquier vector dual es un tensor de rango \((0, 1)\), que actúa sobre vectores.
+    \item Cualquier vector es un tensor de rango \((1, 0)\) que actúa sobre vectores duales.
+    \item Cualquier vector dual es un tensor de rango \((0, 1)\) que actúa sobre vectores.
     \item El tensor métrico es un tensor de rango \((0, 2)\) que toma dos vectores y devuelve un escalar:
     \begin{align}
         \nonumber
-        \mathbf{g}(\mathbf{u},\mathbf{v}) &= g_{ij}[\boldsymbol{\epsilon}^i\otimes\boldsymbol{\epsilon}^j](\mathbf{u},\mathbf{v}) = g_{ij}\,\boldsymbol{\epsilon}^i(\mathbf{u})\otimes\boldsymbol{\epsilon}^j(\mathbf{v})\\
+        \mathbf{g}(\mathbf{u},\mathbf{v}) &= g_{ij}\left[\boldsymbol{\epsilon}^i\otimes\boldsymbol{\epsilon}^j\right](\mathbf{u},\mathbf{v}) = g_{ij}\,\boldsymbol{\epsilon}^i(\mathbf{u})\otimes\boldsymbol{\epsilon}^j(\mathbf{v})\\
         &= g_{ij}u^k v^l\,\boldsymbol{\epsilon}^i(\mathbf{e}_k)\otimes\boldsymbol{\epsilon}^j(\mathbf{e}_l) = g_{ij}u^i v^j.
     \end{align}
-    Además, es un tensor simétrico porque \(g_{ij}=g_{ji}\). También existen los tensores antisimétricos, que cumplen \(a_{ij} = -a_{ji}\).\footnote{Los tensores antisimétricos, de hecho, son los protagonistas de la integración sobre variedades.}\marginexercise{Demuestra que cualquier tensor de rango \(2\) se puede descomponer en una componente simétrica y otra antisimétrica.\\ Demuestra que la traza de un tensor antisimétrico es siempre nula.}
+    Además, es un tensor simétrico porque \(g_{ij}=g_{ji}\). También existen los tensores antisimétricos que cumplen \(a_{ij} = -a_{ji}\).\footnote{Los tensores antisimétricos, de hecho, son los protagonistas de la integración sobre variedades.}\marginexercise{Demuestra que cualquier tensor de rango \(2\) se puede descomponer en una componente simétrica y otra antisimétrica.\\ Demuestra que la traza de un tensor antisimétrico es siempre nula.}
     \item Los escalares se pueden ver como tensores de rango 0.
     \item La identidad es un tensor de rango \((1, 1)\): \begin{equation}
         \label{eq.2identity}
@@ -441,7 +441,7 @@ Los físicos, en la pereza descuidada que nos caracteriza a ojos de un matemáti
 \begin{observation}
     {Invariancia del tensor identidad
     \label{obs.2-invariancia_identidad}}
-    Una posible preocupación es si las componentes del tensor identidad dependen de la base en la que la expresemos. Uno desearía que no, y comprobarlo es el ejercicio propuesto a la izquierda.\marginexercise{Demuestra que en un cambio de base simultáneo en \(V\) y \(V^*\) las componentes del tensor identidad siguen coincidiendo con la \(\delta\) de Kronecker.}Podemos destacar otro aspecto interesante y relacionado del tensor \(\mathbf{1}\) con la siguiente pregunta: ¿Las componentes de la matriz de cambio de base \(\tensor{T}{_{i'}^i}\) son componentes de algún tensor? La respuesta es afirmativa; simplemente tenemos que considerar el tensor identidad de la \cref{eq.2identity} haciendo un cambio de base en \(V\):
+    Una posible preocupación es si las componentes del tensor identidad dependen de la base en la que la expresemos. Uno desearía que no, y comprobarlo es el ejercicio propuesto a la izquierda.\marginexercise{Demuestra que en un cambio de base simultáneo en \(V\) y \(V^*\) las componentes del tensor identidad siguen coincidiendo con la \(\delta\) de Kronecker.}Podemos destacar otro aspecto interesante y relacionado del tensor \(\mathbf{1}\) con la siguiente pregunta: ¿Las componentes de la matriz de cambio de base \(\tensor{T}{_{i'}^i}\) son componentes de algún tensor? La respuesta es afirmativa; simplemente tenemos que considerar el tensor identidad de la \cref{eq.2identity} haciendo un cambio de base en \(V\), pero no en \(V^*\):
     \begin{equation}
         \mathbf{1} = \delta^i_j\, \mathbf{e}_i\otimes\boldsymbol{\epsilon}^j = \delta^{i}_{j} \tensor{T}{^{i'}_i}\,\mathbf{e}_{i'}\otimes\boldsymbol{\epsilon}^j = \tensor{T}{^{i'}_j}\,\mathbf{e}_{i'}\otimes\boldsymbol{\epsilon}^j.
     \end{equation}
