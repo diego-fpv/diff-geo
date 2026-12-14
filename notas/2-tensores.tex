@@ -93,7 +93,7 @@ donde \(v^{i/i'}\) son los coeficientes de las expansiones lineales respectivas.
 \begin{equation}
     v^i\mathbf{e}_i = v^{i'}\tensor{T}{_{i'}^i} \mathbf{e}_i \implies v^i = v^{i'}\tensor{T}{_{i'}^i},
 \end{equation}
-que se deduce de la unicidad de la expansión de \(\mathbf{v}\) en la base \(\mathfrak{B}\). \marginexercise{Supón que las bases son ortogonales. Demuestra que los elementos de la matriz de cambio de base son \(\tensor{T}{_{i'}^i} = g(\mathbf{e}_{i'},\mathbf{e}_i)\).} Recordemos de la \cref{subsec.1transformaciones} que los vectores y las componentes se transformaban a la inversa. Aquí hemos obtenido exactamente lo mismo: la matriz que nos lleva de \(\mathbf{e}_{i}\) a \(\mathbf{e}_{i'}\) es la misma que nos lleva de \(v^{i'}\) a \(v^i\).
+que se deduce de la unicidad de la expansión de \(\mathbf{v}\) en la base \(\mathfrak{B}\). \marginexercise{Supón que las bases son ortonormales. Demuestra que los elementos de la matriz de cambio de base son \(\tensor{T}{_{i'}^i} = g(\mathbf{e}_{i'},\mathbf{e}_i)\).} Recordemos de la \cref{subsec.1transformaciones} que los vectores y las componentes se transformaban a la inversa. Aquí hemos obtenido exactamente lo mismo: la matriz que nos lleva de \(\mathbf{e}_{i}\) a \(\mathbf{e}_{i'}\) es la misma que nos lleva de \(v^{i'}\) a \(v^i\).
 
 Volvamos ahora a la cuestión de obtener \(g_{ij}\) en otra base. Por la linealidad en ambas componentes, \(g_{i'j'}\) se puede escribir como
 \begin{equation}
@@ -203,14 +203,14 @@ es decir, que las componentes de \(\boldsymbol{\omega}\) salen de contraer la m�
     \label{ex.2bajarindice}}
     Sea un espacio vectorial \(V\) con producto escalar \(g\), con componentes 
     \begin{equation*}
-        g_{11} = 9,\quad g_{12} = 2,\quad g_{22} = 1/4.
+        g_{11} = 9,\quad g_{12} = 2,\quad g_{22} = 1/2.
     \end{equation*}
     en la base \(\mathfrak{B}= \{\mathbf{e}_i\}_{i=1}^2\). Veamos qué sucede al bajar el índice de las componentes de un vector \(\mathbf{v} = v^i\mathbf{e}_i = 1\mathbf{e}_1 + 2\mathbf{e}_2\):
     \begin{equation}
         v_j = g_{ij}v^i \implies \left\{
             \begin{aligned}
                 v_1 &= 9\cdot 1 + 2\cdot 2 = 13\\
-                v_2 &= 2\cdot 1 + 1/4\cdot 2 = 5/2
+                v_2 &= 2\cdot 1 + 1/2\cdot 2 = 3
             \end{aligned}
         \right.
     \end{equation}
@@ -220,7 +220,7 @@ es decir, que las componentes de \(\boldsymbol{\omega}\) salen de contraer la m�
         \left\{
             \begin{aligned}
                 (\omega_{\mathbf{e}_1})_1 &= 9\cdot 1 + 2\cdot 0 = 9 = g_{11}\\
-                (\omega_{\mathbf{e}_1})_2 &= 2\cdot 1 + 1/4\cdot 0 = 2 = g_{12}
+                (\omega_{\mathbf{e}_1})_2 &= 2\cdot 1 + 1/2\cdot 0 = 2 = g_{12}
             \end{aligned}
         \right.
     \end{equation}
@@ -229,7 +229,7 @@ es decir, que las componentes de \(\boldsymbol{\omega}\) salen de contraer la m�
         \left\{
             \begin{aligned}
                 (\omega_{\mathbf{e}_2})_1 &= 9\cdot 0 + 2\cdot 1 = 2 = g_{21}\\
-                (\omega_{\mathbf{e}_2})_2 &= 2\cdot 0 + 1/4\cdot 1 = 1/4 = g_{22}
+                (\omega_{\mathbf{e}_2})_2 &= 2\cdot 0 + 1/2\cdot 1 = 1/2 = g_{22}
             \end{aligned}
         \right.
     \end{equation}
