@@ -3,5 +3,3 @@ jupyterlite-pyodide-kernel
 jupyter-server
 ipywidgets
 ipympl
-einsteinpy
-scipy
